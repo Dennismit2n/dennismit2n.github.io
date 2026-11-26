@@ -1,24 +1,31 @@
 {
  "black_market": {
-  "nr": "008",
-  "place": "Moxxi’s Lost Bar (verlassene Moxxi-Bar bei Sanctuary)",
-  "area": "Heart of the Mountain",
-  "region": "Terminus Range",
-  "how": "Schnellreise zu Bones of Sanctuary, dann nach Norden an Sanctuary und dem Höhleneingang vorbei und durch die Felsen kriechen; der Automat steht in der verlassenen Moxxi-Bar. Bisher nur von MentalMars bestätigt.",
+  "nr": "009",
+  "place": "Hollow Nob",
+  "area": "The Howl",
+  "region": "Fadefields",
+  "how": "Schnellreise zur Shut-Eye Keep Safehouse, dann nach Westen zur Höhle Hollow Nob; der Automat steht oben auf dem Holzsteg vor dem letzten Bereich. Voraussetzung: Mission „Savage Salvage“ abgeschlossen. Bisher nur von MentalMars bestätigt.",
   "note": "Das Angebot ist bei jedem anders: 2 Legendaries in je 4 Varianten, ein Kauf pro Besuch, danach 30 Minuten Wartezeit."
  },
  "encore": {
-  "boss": "Callous Harbinger of Annihilating Death (C.H.A.D.)",
-  "where": "Order Bunker „Craven’s Nook“ in der Provinz Heart of the Mountain (Terminus Range). Schnellreise zu Bones of Sanctuary und nach Norden in die Höhle laufen. Der Big-Encore-Automat steht direkt vor der Arena.",
+  "boss": "Rocken Roller",
+  "where": "Abandoned Auger Mine „Trinket Crevass“ in der Provinz Ruined Sumplands (Carcadia Burn). Schnellreise zum Judgement’s Lapse Order Silo, aus dem Fenster springen und nach Westen zum Mineneingang fahren. Der Big-Encore-Automat steht vor der Arena.",
   "loot": [
-   "Atling Gun",
-   "Hot Slugger",
-   "Kaleidosplode"
+   "AF1000",
+   "San Saba Songbird",
+   "TK’s Wave"
   ],
-  "note": "Wochen-Herausforderung am Big-Encore-Automaten von Moxxi vor der Arena (roter Boss-Marker auf der Karte, freigeschaltet nach der Story ab UVH-Rang 1): kostet Eridium, der Boss hat doppelte HP. Die Dedicated Legendaries fallen dann mit festen 30 % statt 9 % (Pearlescent 1,18 %, Phosphene 1,5 %), unabhängig vom UVH: Atling Gun (Heavy Weapon), Hot Slugger (Shotgun) und Kaleidosplode (Shotgun). Tipp: Erst den Schild mit Shock-Schaden runterholen, dann die Panzerung mit Corrosive. C.H.A.D. feuert Energie-Schrotsalven und elektrifiziert den Boden per Stampfer; die Synthetic Soldiers, die nachspawnen, eignen sich für einen Second Wind. Quelle: MentalMars."
+  "note": "Wochen-Herausforderung am Big-Encore-Automaten von Moxxi vor der Arena (roter Boss-Marker auf der Karte, freigeschaltet nach der Story ab UVH-Rang 1): kostet Eridium, der Boss hat doppelte HP. Die Dedicated Legendaries fallen dann mit festen 30 % (Pearlescent 1,18 %), unabhängig vom UVH: AF1000 (Repkit), San Saba Songbird (Pistol) und TK’s Wave (Shotgun). Tipp: Zerschieß die Kristalle auf seinem Rücken, um die violette Vile-Panzerung zu brechen; gegen die rote Flesh-Leiste hilft Incendiary-Schaden. Quelle: MentalMars."
  },
- "reset_utc": "2026-11-26T17:00:00Z",
+ "reset_utc": "2026-12-03T17:00:00Z",
  "shift": [
+  {
+   "c": "Z6RBB-9JZHB-BJJTT-JTJJT-3T5X9",
+   "r": "5 Golden Keys",
+   "k": "keys",
+   "a": "2026-11-25",
+   "x": "2026-12-01"
+  },
   {
    "a": "2026-09-29",
    "c": "CSKJJ-63XZ6-BSKHK-SBBJJ-RRB9F",
@@ -87,10 +94,10 @@
    "x": ""
   },
   {
-   "c": "3S6B3-56Z5W-CFBJC-JTTBJ-ZW3BW",
-   "r": "4 Waffen-Skins „Troubled Upbringing“, „Tally Them All“, „Merch Line“, „Fresh Spray“",
-   "k": "cosm",
    "a": "2026-11-16",
+   "c": "3S6B3-56Z5W-CFBJC-JTTBJ-ZW3BW",
+   "k": "cosm",
+   "r": "4 Waffen-Skins „Troubled Upbringing“, „Tally Them All“, „Merch Line“, „Fresh Spray“",
    "x": "2030-12-31"
   },
   {
@@ -210,7 +217,7 @@
  ],
  "sources": [
   [
-   "Gearbox/MentalMars: Weekly Rotation 19.11.2026",
+   "Gearbox/MentalMars: Weekly Rotation 26.11.2026",
    "https://mentalmars.com/borderlands-4/patch-notes/"
   ],
   [
@@ -222,8 +229,8 @@
    "https://mentalmars.com/borderlands-4/gameplay/moxxis-encore/"
   ],
   [
-   "MentalMars: C.H.A.D.",
-   "https://mentalmars.com/bosses-enemies/callous-harbinger-of-annihilating-death/"
+   "MentalMars: Rocken Roller",
+   "https://mentalmars.com/bosses-enemies/rocken-roller/"
   ],
   [
    "MentalMars: Black Market",
@@ -242,19 +249,19 @@
    "https://borderlands.2k.com/borderlands-4/update-notes/"
   ]
  ],
- "updated": "2026-11-19T18:48:08Z",
+ "updated": "2026-11-26T18:47:28Z",
  "v": 1,
- "week_end": "2026-11-26",
- "week_start": "2026-11-19",
+ "week_end": "2026-12-03",
+ "week_start": "2026-11-26",
  "wildcard": {
-  "mission": "Old Raymond",
+  "mission": "Mob Rules",
   "mods": [
-   "Wealthy",
-   "Regenerative",
-   "Quartermaster"
+   "Leaking",
+   "Tricky",
+   "Ticking"
   ],
-  "reward": "Rainbow Vomit",
-  "reward_info": "Jakobs-Shotgun, Legendary",
+  "reward": "Sideshow",
+  "reward_info": "Tediore-Pistole, Legendary",
   "note": "Die Belohnung ist garantiert, und du kannst die Mission die ganze Woche wiederholen, bis der Roll passt. Start: ECHO-Menü → Karte → Wildcard-Symbol unten links gedrückt halten."
  }
 }
