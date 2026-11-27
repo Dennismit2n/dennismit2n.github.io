@@ -4724,6 +4724,244 @@ var GUIDES = {
       ko: 'https://github.com/Dennismit2n/kugelblitz/blob/main/README.md'
     }
   },
+  automap: {
+    purpose: {
+      de: 'Für alle, die in GTA VI den Überblick behalten wollen, ohne sich das Spiel verraten zu lassen. Gee Tee Auto-MAP+ ist eine inoffizielle Karte mit Checkliste: Orte und Läden aus der Community-Karte gtadb.org, die 100-%-Liste des Spiels, Missionen, ein Nachschlagen für Ausrüstung und Herausforderungen und deine eigenen Pins. Ein Schalter hält alles spoilerfrei bis zu dem Kapitel, in dem du gerade bist. Dein Fortschritt liegt nur in deinem Browser, ohne Konto. Die Seite ist ein Fanprojekt und nicht verbunden mit Rockstar Games oder Take-Two Interactive.',
+      en: 'For everyone who wants to keep track in GTA VI without having the game spoiled. Gee Tee Auto-MAP+ is an unofficial map with a checklist: places and shops from the community map gtadb.org, the game’s 100% list, missions, a look-up section for gear and challenges, and your own pins. A switch keeps everything spoiler free up to the chapter you are in. Your progress stays in your browser only, no account. The site is a fan project and is not affiliated with Rockstar Games or Take-Two Interactive.',
+      es: 'Para quien quiere llevar el control en GTA VI sin que le destripen el juego. Gee Tee Auto-MAP+ es un mapa no oficial con lista de control: lugares y tiendas del mapa de la comunidad gtadb.org, la lista del 100 % del juego, misiones, un apartado de consulta para equipo y desafíos y tus propios pins. Un interruptor mantiene todo sin spoilers hasta el capítulo en el que estás. Tu progreso se queda solo en tu navegador, sin cuenta. La página es un proyecto de fan y no está afiliada a Rockstar Games ni a Take-Two Interactive.',
+      fr: 'Pour tous ceux qui veulent garder le fil dans GTA VI sans se faire gâcher le jeu. Gee Tee Auto-MAP+ est une carte non officielle avec liste de suivi : lieux et boutiques de la carte communautaire gtadb.org, la liste des 100 % du jeu, les missions, une section de consultation pour l’équipement et les défis, et vos propres pins. Un interrupteur garde tout sans spoiler jusqu’au chapitre où vous en êtes. Votre progression reste uniquement dans votre navigateur, sans compte. Le site est un projet de fan et n’est pas affilié à Rockstar Games ni à Take-Two Interactive.',
+      it: 'Per chi vuole tenere il filo in GTA VI senza farsi rovinare il gioco. Gee Tee Auto-MAP+ è una mappa non ufficiale con checklist: luoghi e negozi della mappa della community gtadb.org, la lista del 100 % del gioco, missioni, una sezione di consultazione per equipaggiamento e sfide e i tuoi pin. Un interruttore tiene tutto senza spoiler fino al capitolo in cui ti trovi. I tuoi progressi restano solo nel tuo browser, senza account. Il sito è un progetto di fan e non è affiliato a Rockstar Games né a Take-Two Interactive.',
+      nl: 'Voor iedereen die in GTA VI het overzicht wil houden zonder dat het spel wordt verklapt. Gee Tee Auto-MAP+ is een onofficiële kaart met checklist: plekken en winkels van de communitykaart gtadb.org, de 100%-lijst van het spel, missies, een opzoekgedeelte voor uitrusting en uitdagingen en je eigen pins. Een schakelaar houdt alles spoilervrij tot het hoofdstuk waarin je zit. Je voortgang blijft alleen in je browser, zonder account. De site is een fanproject en is niet verbonden met Rockstar Games of Take-Two Interactive.',
+      pl: 'Dla każdego, kto chce w GTA VI mieć wszystko pod kontrolą, bez psucia sobie gry. Gee Tee Auto-MAP+ to nieoficjalna mapa z listą kontrolną: miejsca i sklepy z mapy społeczności gtadb.org, lista 100% z gry, misje, sekcja wyszukiwania sprzętu i wyzwań oraz twoje własne piny. Przełącznik trzyma wszystko bez spoilerów do rozdziału, w którym jesteś. Twój postęp zostaje tylko w twojej przeglądarce, bez konta. Strona jest projektem fanowskim i nie ma związku z Rockstar Games ani Take-Two Interactive.',
+      pt: 'Para quem quer acompanhar tudo em GTA VI sem ter o jogo estragado. Gee Tee Auto-MAP+ é um mapa não oficial com checklist: lugares e lojas do mapa da comunidade gtadb.org, a lista dos 100% do jogo, missões, uma seção de consulta para equipamentos e desafios e seus próprios pins. Um interruptor mantém tudo sem spoilers até o capítulo em que você está. Seu progresso fica só no seu navegador, sem conta. O site é um projeto de fã e não tem vínculo com a Rockstar Games nem com a Take-Two Interactive.',
+      tr: 'GTA VI’da oyunun spoiler’ını yemeden yolunu bulmak isteyen herkes için. Gee Tee Auto-MAP+, kontrol listeli resmî olmayan bir haritadır: topluluk haritası gtadb.org’dan yerler ve dükkânlar, oyunun %100 listesi, görevler, ekipman ve meydan okumalara bakmak için bir bölüm ve kendi pinleriniz. Bir anahtar, içinde bulunduğunuz bölüme kadar her şeyi spoilersiz tutar. İlerlemeniz yalnızca tarayıcınızda durur, hesap yok. Site bir hayran projesidir ve Rockstar Games ya da Take-Two Interactive ile bağlantılı değildir.',
+      ru: 'Для всех, кто хочет не терять ориентиры в GTA VI и не нарваться на спойлеры. Gee Tee Auto-MAP+ представляет собой неофициальную карту с чек-листом: места и магазины с карты сообщества gtadb.org, список 100% из игры, миссии, раздел поиска по снаряжению и испытаниям и ваши собственные метки. Переключатель скрывает всё, что идёт после вашей главы. Прогресс хранится только в вашем браузере, без аккаунта. Сайт является фанатским проектом и не связан с Rockstar Games или Take-Two Interactive.',
+      hi: 'उन सबके लिए जो GTA VI में खेल का मज़ा बिगड़े बिना सब कुछ याद रखना चाहते हैं। Gee Tee Auto-MAP+ चेकलिस्ट वाला एक ग़ैर-आधिकारिक नक्शा है: कम्युनिटी नक्शे gtadb.org की जगहें और दुकानें, खेल की 100% सूची, मिशन, साज़ो-सामान और चुनौतियाँ खोजने का एक हिस्सा, और आपके अपने पिन। एक स्विच आपके मौजूदा चैप्टर तक सब कुछ स्पॉइलर-मुक्त रखता है। आपकी प्रगति सिर्फ़ आपके ब्राउज़र में रहती है, कोई खाता नहीं। यह साइट एक फ़ैन प्रोजेक्ट है और Rockstar Games या Take-Two Interactive से जुड़ी नहीं है।',
+      zh: '适合想在 GTA VI 里掌握全局、又不想被剧透的人。Gee Tee Auto-MAP+ 是一张带清单的非官方地图：来自社区地图 gtadb.org 的地点和商店、游戏的 100% 清单、任务、用来查装备和挑战的查询栏目，还有你自己的标记。一个开关会把所有内容隐藏到你当前所在的章节为止。你的进度只保存在浏览器里，无需账号。本站是粉丝项目，与 Rockstar Games 或 Take-Two Interactive 无关。',
+      ja: 'GTA VI で、ゲームのネタバレを受けずに全体を把握したい人のために。Gee Tee Auto-MAP+ はチェックリスト付きの非公式マップです。コミュニティマップ gtadb.org の場所や店、ゲームの100%リスト、ミッション、装備やチャレンジを調べるコーナー、そして自分のピンがあります。スイッチをオンにすると、いま進めている章より先の内容はすべて隠れます。進捗はブラウザの中だけに残り、アカウントは要りません。このサイトはファンプロジェクトで、Rockstar Games や Take-Two Interactive とは関係がありません。',
+      ko: 'GTA VI에서 게임을 스포일러당하지 않고 전체를 파악하고 싶은 분을 위한 지도입니다. Gee Tee Auto-MAP+는 체크리스트가 있는 비공식 지도로, 커뮤니티 지도 gtadb.org의 장소와 상점, 게임의 100% 목록, 미션, 장비와 도전 과제를 찾아보는 코너, 그리고 내 핀이 있습니다. 스위치 하나로 지금 진행 중인 챕터 이후의 내용은 모두 숨겨집니다. 진행 상황은 브라우저에만 저장되며 계정은 필요 없습니다. 이 사이트는 팬 프로젝트이며 Rockstar Games나 Take-Two Interactive와 무관합니다.'
+    },
+    shots: [
+      {
+        files: {
+          de: ['automap-de.webp', 1440, 900],
+          en: ['automap-en.webp', 1440, 900]
+        },
+        alt: {
+          de: 'Gee Tee Auto-MAP+ am Rechner: links die dunkle Karte, herangezoomt auf Vice City mit Straßennamen, rosa Punkten für Community-Orte und kleinen Piktogrammen für Restaurants, Hotels, Haltestellen und ein Parkhaus mit blauem „P“. Darüber die Knöpfe „Pin setzen“, „Pins teilen“ und „Ganze Karte“. Oben der Kopf mit dem grünen Schalter „SPOILERFREI“, Durchgang, Kapitel 1, Darstellung und Sprache, darunter das Suchfeld. Rechts die Reiter Karte, 100 %, Nachschlagen, Missionen und Daten, der Fortschritt (0/43 Orte, 0/35 Zeilen, 0/95 Missionen) und die Filter für Countys und Kategorien.',
+          en: 'Gee Tee Auto-MAP+ on a computer: on the left the dark map, zoomed in on Vice City with street names, pink dots for community places and small pictograms for restaurants, hotels, transit stops and a parking garage with a blue “P”. Above it the buttons “Set pin”, “Share pins” and “Whole map”. At the top the header with the green “SPOILER FREE” switch, playthrough, chapter 1, appearance and language, below it the search field. On the right the tabs Map, 100%, Look up, Missions and Data, the progress (0/43 places, 0/35 rows, 0/95 missions) and the filters for counties and categories.',
+          es: 'Gee Tee Auto-MAP+ en el ordenador: a la izquierda el mapa oscuro, ampliado sobre Vice City con nombres de calles, puntos rosas para lugares de la comunidad y pequeños pictogramas de restaurantes, hoteles, paradas y un aparcamiento con una «P» azul. Encima los botones «Set pin», «Share pins» y «Whole map». Arriba la cabecera con el interruptor verde «SPOILER FREE», partida, capítulo 1, apariencia e idioma, y debajo el campo de búsqueda. A la derecha las pestañas Map, 100%, Look up, Missions y Data, el progreso (0/43 lugares, 0/35 filas, 0/95 misiones) y los filtros de condados y categorías.',
+          fr: 'Gee Tee Auto-MAP+ sur ordinateur : à gauche la carte sombre, zoomée sur Vice City avec les noms de rues, des points roses pour les lieux de la communauté et de petits pictogrammes de restaurants, d’hôtels, d’arrêts et d’un parking avec un « P » bleu. Au-dessus les boutons « Set pin », « Share pins » et « Whole map ». En haut l’en-tête avec l’interrupteur vert « SPOILER FREE », la partie, le chapitre 1, l’apparence et la langue, en dessous le champ de recherche. À droite les onglets Map, 100%, Look up, Missions et Data, la progression (0/43 lieux, 0/35 lignes, 0/95 missions) et les filtres des comtés et des catégories.',
+          it: 'Gee Tee Auto-MAP+ sul computer: a sinistra la mappa scura, ingrandita su Vice City con i nomi delle strade, punti rosa per i luoghi della community e piccoli pittogrammi di ristoranti, hotel, fermate e un parcheggio con una «P» blu. Sopra i pulsanti «Set pin», «Share pins» e «Whole map». In alto l’intestazione con l’interruttore verde «SPOILER FREE», partita, capitolo 1, aspetto e lingua, sotto il campo di ricerca. A destra le schede Map, 100%, Look up, Missions e Data, i progressi (0/43 luoghi, 0/35 righe, 0/95 missioni) e i filtri per contee e categorie.',
+          nl: 'Gee Tee Auto-MAP+ op de computer: links de donkere kaart, ingezoomd op Vice City met straatnamen, roze stippen voor plekken van de community en kleine pictogrammen voor restaurants, hotels, haltes en een parkeergarage met een blauwe „P”. Erboven de knoppen „Set pin”, „Share pins” en „Whole map”. Bovenaan de kop met de groene schakelaar „SPOILER FREE”, speelronde, hoofdstuk 1, weergave en taal, daaronder het zoekveld. Rechts de tabbladen Map, 100%, Look up, Missions en Data, de voortgang (0/43 plekken, 0/35 regels, 0/95 missies) en de filters voor counties en categorieën.',
+          pl: 'Gee Tee Auto-MAP+ na komputerze: po lewej ciemna mapa, przybliżona na Vice City, z nazwami ulic, różowymi punktami miejsc ze społeczności i małymi piktogramami restauracji, hoteli, przystanków oraz parkingu z niebieskim „P”. Nad nią przyciski „Set pin”, „Share pins” i „Whole map”. U góry nagłówek z zielonym przełącznikiem „SPOILER FREE”, podejściem, rozdziałem 1, wyglądem i językiem, pod nim pole wyszukiwania. Po prawej karty Map, 100%, Look up, Missions i Data, postęp (0/43 miejsc, 0/35 wierszy, 0/95 misji) oraz filtry hrabstw i kategorii.',
+          pt: 'Gee Tee Auto-MAP+ no computador: à esquerda o mapa escuro, ampliado em Vice City, com nomes de ruas, pontos rosa para lugares da comunidade e pequenos pictogramas de restaurantes, hotéis, pontos de parada e um estacionamento com um “P” azul. Acima os botões “Set pin”, “Share pins” e “Whole map”. No alto o cabeçalho com o interruptor verde “SPOILER FREE”, campanha, capítulo 1, aparência e idioma, e abaixo o campo de busca. À direita as abas Map, 100%, Look up, Missions e Data, o progresso (0/43 lugares, 0/35 linhas, 0/95 missões) e os filtros de condados e categorias.',
+          tr: 'Bilgisayarda Gee Tee Auto-MAP+: solda koyu harita, Vice City’ye yakınlaştırılmış; sokak adları, topluluk yerleri için pembe noktalar, restoranlar, oteller, duraklar ve mavi “P” işaretli bir otopark için küçük simgeler var. Üstte “Set pin”, “Share pins” ve “Whole map” düğmeleri. En üstte yeşil “SPOILER FREE” anahtarı, oynayış, 1. bölüm, görünüm ve dil ile altında arama alanı olan başlık. Sağda Map, 100%, Look up, Missions ve Data sekmeleri, ilerleme (0/43 yer, 0/35 satır, 0/95 görev) ve ilçeler ile kategoriler için filtreler.',
+          ru: 'Gee Tee Auto-MAP+ на компьютере: слева тёмная карта, приближенная к Vice City, с названиями улиц, розовыми точками для мест от сообщества и маленькими значками ресторанов, отелей, остановок и парковки с синей буквой «P». Над ней кнопки «Set pin», «Share pins» и «Whole map». Вверху шапка с зелёным переключателем «SPOILER FREE», прохождением, главой 1, оформлением и языком, ниже поле поиска. Справа вкладки Map, 100%, Look up, Missions и Data, прогресс (0/43 места, 0/35 строк, 0/95 миссий) и фильтры по округам и категориям.',
+          hi: 'कंप्यूटर पर Gee Tee Auto-MAP+: बाईं ओर गहरे रंग का नक्शा, Vice City पर ज़ूम किया हुआ, सड़कों के नामों, कम्युनिटी जगहों के गुलाबी बिंदुओं और रेस्तराँ, होटल, स्टॉप तथा नीले “P” वाली पार्किंग के छोटे चिह्नों के साथ। उसके ऊपर “Set pin”, “Share pins” और “Whole map” बटन। सबसे ऊपर हेडर में हरा “SPOILER FREE” स्विच, प्लेथ्रू, चैप्टर 1, दिखावट और भाषा, उनके नीचे खोज बॉक्स। दाईं ओर Map, 100%, Look up, Missions और Data टैब, प्रगति (0/43 जगहें, 0/35 पंक्तियाँ, 0/95 मिशन) और काउंटियों व श्रेणियों के फ़िल्टर।',
+          zh: '电脑上的 Gee Tee Auto-MAP+：左边是深色地图，放大到 Vice City，有街道名称、表示社区地点的粉色圆点，以及餐厅、酒店、车站和带蓝色“P”的停车场的小图标。地图上方是“Set pin”“Share pins”和“Whole map”按钮。顶部是页眉，有绿色的“SPOILER FREE”开关、周目、第 1 章、外观和语言，下面是搜索框。右边是 Map、100%、Look up、Missions 和 Data 标签页、进度（0/43 个地点、0/35 行、0/95 个任务），以及郡和分类的筛选。',
+          ja: 'パソコン版 Gee Tee Auto-MAP+。左に暗い地図があり、Vice City にズームして、通りの名前、コミュニティの場所を示すピンクの点、レストラン、ホテル、停留所、青い「P」の駐車場の小さなアイコンが見えます。その上に「Set pin」「Share pins」「Whole map」のボタン。いちばん上のヘッダーには緑の「SPOILER FREE」スイッチ、プレイスルー、第1章、外観、言語があり、その下に検索欄があります。右にはタブ Map、100%、Look up、Missions、Data、進捗（場所0/43、行0/35、ミッション0/95）、そして郡とカテゴリーのフィルターが並びます。',
+          ko: '컴퓨터의 Gee Tee Auto-MAP+입니다. 왼쪽에 어두운 지도가 Vice City로 확대되어 있고, 거리 이름, 커뮤니티 장소를 나타내는 분홍색 점, 식당, 호텔, 정류장, 파란 “P”가 있는 주차장의 작은 아이콘이 보입니다. 그 위에 “Set pin”, “Share pins”, “Whole map” 버튼이 있습니다. 맨 위 헤더에는 초록색 “SPOILER FREE” 스위치, 플레이스루, 챕터 1, 화면 테마, 언어가 있고 그 아래에 검색창이 있습니다. 오른쪽에는 Map, 100%, Look up, Missions, Data 탭과 진행 상황(장소 0/43, 줄 0/35, 미션 0/95), 카운티와 카테고리 필터가 있습니다.'
+        }
+      },
+      {
+        files: {
+          de: ['automap-handy-de.webp', 780, 1688],
+          en: ['automap-handy-en.webp', 780, 1688]
+        },
+        alt: {
+          de: 'Gee Tee Auto-MAP+ auf dem Handy hochkant: oben der Kopf mit Name, grünem Schalter „SPOILERFREI“, Durchgang, Kapitel, Darstellung, Sprache und Suchfeld. Darunter die ganze Karte im Raster der Planquadrate A bis M und 1 bis 9, mit Bündeln in den Farben der Countys, die die Zahl ihrer Orte tragen, einzelnen Pins und Piktogrammen. Über der Karte die Knöpfe „Pin setzen“, „Pins teilen“ und „Ganze Karte“, unten die Quellenangabe gtadb.org, mapheist.com und gta.wiki und die Legende.',
+          en: 'Gee Tee Auto-MAP+ on a phone held upright: at the top the header with the name, the green “SPOILER FREE” switch, playthrough, chapter, appearance, language and the search field. Below it the whole map in a grid from A to M and 1 to 9, with clusters in the colors of the counties that carry the number of their places, single pins and pictograms. Above the map the buttons “Set pin”, “Share pins” and “Whole map”, at the bottom the credits gtadb.org, mapheist.com and gta.wiki and the legend.',
+          es: 'Gee Tee Auto-MAP+ en el móvil en vertical: arriba la cabecera con el nombre, el interruptor verde «SPOILER FREE», partida, capítulo, apariencia, idioma y el campo de búsqueda. Debajo el mapa entero en una cuadrícula de la A a la M y del 1 al 9, con grupos en los colores de los condados que llevan el número de sus lugares, pins sueltos y pictogramas. Sobre el mapa los botones «Set pin», «Share pins» y «Whole map», abajo los créditos gtadb.org, mapheist.com y gta.wiki y la leyenda.',
+          fr: 'Gee Tee Auto-MAP+ sur téléphone en position verticale : en haut l’en-tête avec le nom, l’interrupteur vert « SPOILER FREE », la partie, le chapitre, l’apparence, la langue et le champ de recherche. En dessous toute la carte dans une grille de A à M et de 1 à 9, avec des groupes aux couleurs des comtés qui portent le nombre de leurs lieux, des pins isolés et des pictogrammes. Au-dessus de la carte les boutons « Set pin », « Share pins » et « Whole map », en bas les sources gtadb.org, mapheist.com et gta.wiki et la légende.',
+          it: 'Gee Tee Auto-MAP+ sul telefono in verticale: in alto l’intestazione con il nome, l’interruttore verde «SPOILER FREE», partita, capitolo, aspetto, lingua e il campo di ricerca. Sotto l’intera mappa in una griglia da A a M e da 1 a 9, con gruppi nei colori delle contee che riportano il numero dei loro luoghi, singoli pin e pittogrammi. Sopra la mappa i pulsanti «Set pin», «Share pins» e «Whole map», in basso le fonti gtadb.org, mapheist.com e gta.wiki e la legenda.',
+          nl: 'Gee Tee Auto-MAP+ op een telefoon rechtop: bovenaan de kop met de naam, de groene schakelaar „SPOILER FREE”, speelronde, hoofdstuk, weergave, taal en het zoekveld. Daaronder de hele kaart in een raster van A tot M en 1 tot 9, met clusters in de kleuren van de counties die het aantal plekken dragen, losse pins en pictogrammen. Boven de kaart de knoppen „Set pin”, „Share pins” en „Whole map”, onderaan de bronvermelding gtadb.org, mapheist.com en gta.wiki en de legenda.',
+          pl: 'Gee Tee Auto-MAP+ na telefonie w pionie: u góry nagłówek z nazwą, zielonym przełącznikiem „SPOILER FREE”, podejściem, rozdziałem, wyglądem, językiem i polem wyszukiwania. Pod nim cała mapa w siatce od A do M i od 1 do 9, ze skupiskami w kolorach hrabstw, które pokazują liczbę swoich miejsc, pojedynczymi pinami i piktogramami. Nad mapą przyciski „Set pin”, „Share pins” i „Whole map”, na dole źródła gtadb.org, mapheist.com i gta.wiki oraz legenda.',
+          pt: 'Gee Tee Auto-MAP+ no celular na vertical: no alto o cabeçalho com o nome, o interruptor verde “SPOILER FREE”, campanha, capítulo, aparência, idioma e o campo de busca. Abaixo o mapa inteiro em uma grade de A a M e de 1 a 9, com grupos nas cores dos condados que mostram o número de seus lugares, pins avulsos e pictogramas. Acima do mapa os botões “Set pin”, “Share pins” e “Whole map”, embaixo os créditos gtadb.org, mapheist.com e gta.wiki e a legenda.',
+          tr: 'Gee Tee Auto-MAP+ telefonda dik tutulmuş: üstte adı, yeşil “SPOILER FREE” anahtarı, oynayış, bölüm, görünüm, dil ve arama alanı olan başlık. Altında A’dan M’ye ve 1’den 9’a kare ızgarasında tüm harita; ilçelerin renklerinde, yer sayısını taşıyan kümeler, tek pinler ve simgeler. Haritanın üstünde “Set pin”, “Share pins” ve “Whole map” düğmeleri, altta gtadb.org, mapheist.com ve gta.wiki kaynak bilgisi ile lejant.',
+          ru: 'Gee Tee Auto-MAP+ на телефоне в вертикальном положении: вверху шапка с названием, зелёным переключателем «SPOILER FREE», прохождением, главой, оформлением, языком и полем поиска. Ниже вся карта в сетке квадратов от A до M и от 1 до 9, с кластерами в цветах округов, на которых указано число мест, одиночными метками и значками. Над картой кнопки «Set pin», «Share pins» и «Whole map», внизу источники gtadb.org, mapheist.com и gta.wiki и легенда.',
+          hi: 'फ़ोन पर सीधा पकड़े हुए Gee Tee Auto-MAP+: ऊपर हेडर में नाम, हरा “SPOILER FREE” स्विच, प्लेथ्रू, चैप्टर, दिखावट, भाषा और खोज बॉक्स। उसके नीचे A से M और 1 से 9 तक के ग्रिड में पूरा नक्शा, काउंटियों के रंगों में गुच्छे जिन पर जगहों की संख्या लिखी है, अकेले पिन और चिह्न। नक्शे के ऊपर “Set pin”, “Share pins” और “Whole map” बटन, नीचे gtadb.org, mapheist.com और gta.wiki के स्रोत और लेजेंड।',
+          zh: '竖拿手机上的 Gee Tee Auto-MAP+：顶部页眉有名称、绿色的“SPOILER FREE”开关、周目、章节、外观、语言和搜索框。下面是按 A 到 M、1 到 9 方格划分的整张地图，有按各郡颜色显示、标着地点数量的聚合点，以及单个标记和图标。地图上方是“Set pin”“Share pins”和“Whole map”按钮，底部是 gtadb.org、mapheist.com 和 gta.wiki 的来源说明以及图例。',
+          ja: 'スマホを縦にした Gee Tee Auto-MAP+。上のヘッダーに名前、緑の「SPOILER FREE」スイッチ、プレイスルー、章、外観、言語、検索欄があります。その下に、A から M と 1 から 9 のマス目に区切った地図全体があり、場所の数が書かれた各郡の色のまとまり、単独のピン、アイコンが見えます。地図の上に「Set pin」「Share pins」「Whole map」のボタン、下には gtadb.org、mapheist.com、gta.wiki の出典と凡例があります。',
+          ko: '휴대폰을 세로로 든 Gee Tee Auto-MAP+입니다. 위쪽 헤더에 이름, 초록색 “SPOILER FREE” 스위치, 플레이스루, 챕터, 화면 테마, 언어, 검색창이 있습니다. 그 아래에는 A부터 M, 1부터 9까지의 격자로 나뉜 전체 지도가 있고, 장소 수가 적힌 카운티 색 묶음, 개별 핀, 아이콘이 보입니다. 지도 위에 “Set pin”, “Share pins”, “Whole map” 버튼이 있고, 아래에는 gtadb.org, mapheist.com, gta.wiki 출처와 범례가 있습니다.'
+        }
+      }
+    ],
+    steps: {
+      de: [
+        'Gee Tee Auto-MAP+ öffnen und oben dein Kapitel wählen. Solange „SPOILERFREI“ grün ist, verbirgt die Karte alles, was danach kommt: Missionsnamen, spätere Orte, Geheimnisse. Für einen zweiten Spielstand legst du im Reiter „Daten“ einen neuen Durchgang an.',
+        'Suchen oder filtern: Das Suchfeld findet Orte, Läden nach ihrer Art (etwa „Kleidung“ oder „Parkhaus“), Zeilen der 100-%-Liste und Radiotitel. Unter „Countys“, „Kategorien“ und „Arten“ blendest du nur ein, was du sehen willst. Ein Klick auf einen Ort öffnet sein Fenster. Die festen Orte wie Unterschlüpfe, Garagen und Sehenswertes hakst du dort ab.',
+        'Eigene Fundorte setzt du mit „Pin setzen“ und einem Tipp auf die Stelle. In den Reitern „100 %“, „Nachschlagen“ und „Missionen“ hakst du ab, was erledigt ist. „Pins teilen“ macht aus deinen Pins einen Link für Freunde, „Exportieren“ im Reiter „Daten“ sichert alles als Datei.'
+      ],
+      en: [
+        'Open Gee Tee Auto-MAP+ and pick your chapter at the top. As long as “SPOILER FREE” is green, the map hides everything that comes later: mission names, later places, secrets. For a second save you create a new playthrough in the “Data” tab.',
+        'Search or filter: the search field finds places, shops by type (such as “clothing” or “parking garage”), rows of the 100% list and radio songs. Under “Counties”, “Categories” and “Types” you show only what you want to see. A click on a place opens its window. The fixed places such as safehouses, garages and sights can be ticked off there.',
+        'Mark your own finds with “Set pin” and a tap on the spot. In the “100%”, “Look up” and “Missions” tabs you tick off what is done. “Share pins” turns your pins into a link for friends, “Export” in the “Data” tab saves everything as a file.'
+      ],
+      es: [
+        'Abre Gee Tee Auto-MAP+ y elige tu capítulo arriba. Mientras «SPOILER FREE» esté en verde, el mapa oculta todo lo que viene después: nombres de misiones, lugares posteriores, secretos. Para otra partida guardada, crea una nueva partida en la pestaña «Data».',
+        'Busca o filtra: el campo de búsqueda encuentra lugares, tiendas por tipo (como «clothing» o «parking garage»), filas de la lista del 100 % y canciones de radio. En «Counties», «Categories» y «Types» muestras solo lo que quieres ver. Un clic en un lugar abre su ventana. Los lugares fijos, como escondites, garajes y sitios de interés, se marcan ahí.',
+        'Marca tus propios hallazgos con «Set pin» y un toque en el sitio. En las pestañas «100%», «Look up» y «Missions» marcas lo que ya está hecho. «Share pins» convierte tus pins en un enlace para amigos, y «Export» en la pestaña «Data» guarda todo como archivo.'
+      ],
+      fr: [
+        'Ouvrez Gee Tee Auto-MAP+ et choisissez votre chapitre en haut. Tant que « SPOILER FREE » est vert, la carte masque tout ce qui vient après : noms de missions, lieux ultérieurs, secrets. Pour une deuxième sauvegarde, vous créez une nouvelle partie dans l’onglet « Data ».',
+        'Cherchez ou filtrez : le champ de recherche trouve des lieux, des boutiques par type (comme « clothing » ou « parking garage »), des lignes de la liste des 100 % et des titres de radio. Sous « Counties », « Categories » et « Types », vous n’affichez que ce que vous voulez voir. Un clic sur un lieu ouvre sa fenêtre. Les lieux fixes comme les planques, les garages et les sites à voir s’y cochent.',
+        'Marquez vos propres trouvailles avec « Set pin » et un appui sur l’endroit. Dans les onglets « 100% », « Look up » et « Missions », vous cochez ce qui est fait. « Share pins » transforme vos pins en lien pour vos amis, « Export » dans l’onglet « Data » sauvegarde tout dans un fichier.'
+      ],
+      it: [
+        'Apri Gee Tee Auto-MAP+ e scegli il tuo capitolo in alto. Finché «SPOILER FREE» è verde, la mappa nasconde tutto ciò che viene dopo: nomi delle missioni, luoghi successivi, segreti. Per un secondo salvataggio crei una nuova partita nella scheda «Data».',
+        'Cerca o filtra: il campo di ricerca trova luoghi, negozi per tipo (come «clothing» o «parking garage»), righe della lista del 100 % e brani radio. Sotto «Counties», «Categories» e «Types» mostri solo ciò che vuoi vedere. Un clic su un luogo apre la sua finestra. I luoghi fissi come rifugi, garage e attrazioni li spunti lì.',
+        'Segna le tue scoperte con «Set pin» e un tocco sul punto. Nelle schede «100%», «Look up» e «Missions» spunti ciò che è fatto. «Share pins» trasforma i tuoi pin in un link per gli amici, «Export» nella scheda «Data» salva tutto in un file.'
+      ],
+      nl: [
+        'Open Gee Tee Auto-MAP+ en kies bovenaan je hoofdstuk. Zolang „SPOILER FREE” groen is, verbergt de kaart alles wat daarna komt: missienamen, latere plekken, geheimen. Voor een tweede spelstand maak je in het tabblad „Data” een nieuwe speelronde aan.',
+        'Zoeken of filteren: het zoekveld vindt plekken, winkels op soort (zoals „clothing” of „parking garage”), regels van de 100%-lijst en radionummers. Onder „Counties”, „Categories” en „Types” toon je alleen wat je wilt zien. Een klik op een plek opent het venster ervan. De vaste plekken zoals schuilplaatsen, garages en bezienswaardigheden vink je daar af.',
+        'Markeer je eigen vondsten met „Set pin” en een tik op de plek. In de tabbladen „100%”, „Look up” en „Missions” vink je af wat klaar is. „Share pins” maakt van je pins een link voor vrienden, „Export” in het tabblad „Data” bewaart alles als bestand.'
+      ],
+      pl: [
+        'Otwórz Gee Tee Auto-MAP+ i wybierz u góry swój rozdział. Dopóki „SPOILER FREE” jest zielone, mapa ukrywa wszystko, co przychodzi później: nazwy misji, późniejsze miejsca, sekrety. Dla drugiego zapisu gry zakładasz nowe podejście na karcie „Data”.',
+        'Szukaj lub filtruj: pole wyszukiwania znajduje miejsca, sklepy według rodzaju (na przykład „clothing” albo „parking garage”), wiersze listy 100% i utwory z radia. W „Counties”, „Categories” i „Types” pokazujesz tylko to, co chcesz zobaczyć. Kliknięcie miejsca otwiera jego okno. Stałe miejsca, takie jak kryjówki, garaże i atrakcje, odhaczasz tam.',
+        'Własne znaleziska oznaczasz przez „Set pin” i dotknięcie miejsca. Na kartach „100%”, „Look up” i „Missions” odhaczasz to, co zrobione. „Share pins” zamienia twoje piny w link dla znajomych, a „Export” na karcie „Data” zapisuje wszystko jako plik.'
+      ],
+      pt: [
+        'Abra o Gee Tee Auto-MAP+ e escolha seu capítulo no alto. Enquanto “SPOILER FREE” estiver verde, o mapa esconde tudo o que vem depois: nomes de missões, lugares posteriores, segredos. Para um segundo save, crie uma nova campanha na aba “Data”.',
+        'Pesquise ou filtre: o campo de busca encontra lugares, lojas por tipo (como “clothing” ou “parking garage”), linhas da lista dos 100% e músicas de rádio. Em “Counties”, “Categories” e “Types” você mostra só o que quer ver. Um clique em um lugar abre a janela dele. Os lugares fixos, como esconderijos, garagens e pontos turísticos, são marcados ali.',
+        'Marque seus próprios achados com “Set pin” e um toque no local. Nas abas “100%”, “Look up” e “Missions” você marca o que já foi feito. “Share pins” transforma seus pins em um link para os amigos, e “Export” na aba “Data” salva tudo como arquivo.'
+      ],
+      tr: [
+        'Gee Tee Auto-MAP+’ı açın ve üstten bölümünüzü seçin. “SPOILER FREE” yeşil olduğu sürece harita sonrasında gelen her şeyi gizler: görev adları, sonraki yerler, sırlar. İkinci bir kayıt için “Data” sekmesinde yeni bir oynayış oluşturun.',
+        'Arayın veya filtreleyin: arama alanı yerleri, türüne göre dükkânları (örneğin “clothing” ya da “parking garage”), %100 listesinin satırlarını ve radyo şarkılarını bulur. “Counties”, “Categories” ve “Types” altında yalnızca görmek istediklerinizi gösterirsiniz. Bir yere tıklamak penceresini açar. Sığınaklar, garajlar ve görülecek yerler gibi sabit yerleri orada işaretleyebilirsiniz.',
+        'Kendi buluntularınızı “Set pin” ile ve yere dokunarak işaretleyin. “100%”, “Look up” ve “Missions” sekmelerinde bitirdiklerinizi işaretlersiniz. “Share pins” pinlerinizi arkadaşlar için bir bağlantıya çevirir, “Data” sekmesindeki “Export” her şeyi dosya olarak kaydeder.'
+      ],
+      ru: [
+        'Откройте Gee Tee Auto-MAP+ и выберите вверху свою главу. Пока «SPOILER FREE» горит зелёным, карта скрывает всё, что идёт дальше: названия миссий, поздние места, секреты. Для второго сохранения создайте новое прохождение во вкладке «Data».',
+        'Ищите или фильтруйте: поле поиска находит места, магазины по типу (например, «clothing» или «parking garage»), строки списка 100% и радиотреки. В разделах «Counties», «Categories» и «Types» вы оставляете только то, что хотите видеть. Щелчок по месту открывает его окно. Постоянные места вроде убежищ, гаражей и достопримечательностей можно отметить там же.',
+        'Свои находки отмечайте через «Set pin» и касание нужной точки. Во вкладках «100%», «Look up» и «Missions» вы отмечаете выполненное. «Share pins» превращает ваши метки в ссылку для друзей, «Export» во вкладке «Data» сохраняет всё в файл.'
+      ],
+      hi: [
+        'Gee Tee Auto-MAP+ खोलें और ऊपर अपना चैप्टर चुनें। जब तक “SPOILER FREE” हरा है, नक्शा उसके बाद आने वाली हर चीज़ छिपाए रखता है: मिशनों के नाम, आगे की जगहें, राज़। दूसरे सेव के लिए “Data” टैब में नया प्लेथ्रू बनाएँ।',
+        'खोजें या फ़िल्टर करें: खोज बॉक्स जगहों, किस्म के हिसाब से दुकानों (जैसे “clothing” या “parking garage”), 100% सूची की पंक्तियों और रेडियो गानों को ढूँढता है। “Counties”, “Categories” और “Types” के नीचे आप सिर्फ़ वही दिखाते हैं जो देखना चाहते हैं। किसी जगह पर क्लिक करने से उसकी विंडो खुलती है। ठिकाने, गैराज और देखने लायक जगहों जैसी तय जगहें आप वहीं टिक कर सकते हैं।',
+        'अपनी खोजी जगहों को “Set pin” से और जगह पर टैप करके चिह्नित करें। “100%”, “Look up” और “Missions” टैब में आप जो हो चुका है उसे टिक करते हैं। “Share pins” आपके पिन को दोस्तों के लिए एक लिंक में बदल देता है, “Data” टैब का “Export” सब कुछ फ़ाइल के रूप में सहेज लेता है।'
+      ],
+      zh: [
+        '打开 Gee Tee Auto-MAP+，在顶部选择你的章节。只要“SPOILER FREE”是绿色，地图就会隐藏之后的一切：任务名称、后面的地点、秘密。想用第二个存档，就在“Data”标签页里新建一个周目。',
+        '搜索或筛选：搜索框可以找到地点、按类型分的商店（比如“clothing”或“parking garage”）、100% 清单的各行和电台歌曲。在“Counties”“Categories”和“Types”下，只显示你想看的内容。点击一个地点会打开它的窗口。避难所、车库和景点这类固定地点可以在那里勾选。',
+        '用“Set pin”并点按位置来标记自己的发现。在“100%”“Look up”和“Missions”标签页里勾掉已完成的内容。“Share pins”会把你的标记变成可发给朋友的链接，“Data”标签页里的“Export”会把全部内容保存为文件。'
+      ],
+      ja: [
+        'Gee Tee Auto-MAP+ を開いて、上で自分の章を選びます。「SPOILER FREE」が緑のあいだは、その先にあるものをすべて地図が隠します。ミッション名も、あとで行く場所も、秘密もです。2つ目のセーブには、タブ「Data」で新しいプレイスルーを作ります。',
+        '検索やフィルターを使います。検索欄では、場所、種類ごとの店（たとえば「clothing」や「parking garage」）、100%リストの行、ラジオの曲が見つかります。「Counties」「Categories」「Types」で、見たいものだけを表示できます。場所をクリックするとそのウィンドウが開きます。隠れ家、ガレージ、名所のような固定の場所は、そこでチェックできます。',
+        '自分で見つけた場所は、「Set pin」を押して地点をタップして記録します。タブ「100%」「Look up」「Missions」では、済んだものにチェックを入れます。「Share pins」を使うと、自分のピンが友だち向けのリンクになり、タブ「Data」の「Export」を使うと、すべてをファイルに保存できます。'
+      ],
+      ko: [
+        'Gee Tee Auto-MAP+를 열고 위에서 자신의 챕터를 고릅니다. “SPOILER FREE”가 초록색인 동안에는 그 뒤에 나오는 것을 지도가 모두 숨깁니다. 미션 이름, 나중에 가는 장소, 비밀까지 전부입니다. 두 번째 저장 데이터가 필요하면 “Data” 탭에서 새 플레이스루를 만드세요.',
+        '검색하거나 필터를 씁니다. 검색창에서는 장소, 종류별 상점(예: “clothing” 또는 “parking garage”), 100% 목록의 줄, 라디오 곡을 찾을 수 있습니다. “Counties”, “Categories”, “Types”에서는 보고 싶은 것만 표시합니다. 장소를 클릭하면 그 창이 열립니다. 은신처, 차고, 명소 같은 고정 장소는 거기서 체크할 수 있습니다.',
+        '직접 찾은 곳은 “Set pin”을 누르고 그 지점을 탭해서 표시합니다. “100%”, “Look up”, “Missions” 탭에서는 끝낸 것을 체크합니다. “Share pins”는 내 핀을 친구에게 보낼 링크로 만들어 주고, “Data” 탭의 “Export”는 모든 것을 파일로 저장합니다.'
+      ]
+    },
+    pitfalls: {
+      de: [
+        'Die Karte kennt nur, was die Community eingetragen hat. Viele Läden und Sammelobjekte fehlen noch, und die Lage der festen Orte ist oft nur ungefähr. Was fehlt, setzt du als eigenen Pin.',
+        'Fortschritt und Pins liegen nur in diesem Browser. Wer die Websitedaten löscht, löscht beides: vorher im Reiter „Daten“ exportieren. Auf ein zweites Gerät kommen sie ebenfalls per Export und Import.',
+        'Offline geht es erst nach dem ersten Besuch, und nur mit den Teilen der Karte, die du schon angesehen hast.',
+        'Die Oberfläche gibt es auf Deutsch und Englisch. Namen aus dem Spiel bleiben im Original.'
+      ],
+      en: [
+        'The map only knows what the community has entered. Many shops and collectibles are still missing, and the position of the fixed places is often only approximate. What is missing you add as your own pin.',
+        'Progress and pins live in this browser only. Clearing the site data deletes both: export in the “Data” tab first. Export and import also carry them to a second device.',
+        'It works offline only after the first visit, and only with the parts of the map you have already looked at.',
+        'The interface comes in German and English. Names from the game stay in the original.'
+      ],
+      es: [
+        'El mapa solo conoce lo que ha anotado la comunidad. Todavía faltan muchas tiendas y coleccionables, y la posición de los lugares fijos suele ser solo aproximada. Lo que falta lo añades como pin propio.',
+        'El progreso y los pins se guardan solo en este navegador. Si borras los datos del sitio, se borran los dos: exporta antes en la pestaña «Data». Con exportar e importar también pasan a un segundo dispositivo.',
+        'Sin conexión solo funciona tras la primera visita, y solo con las partes del mapa que ya has mirado.',
+        'La interfaz está en alemán y en inglés. Los nombres del juego se quedan en el original.'
+      ],
+      fr: [
+        'La carte ne connaît que ce que la communauté a saisi. Beaucoup de boutiques et d’objets à collectionner manquent encore, et la position des lieux fixes n’est souvent qu’approximative. Ce qui manque, vous l’ajoutez comme pin personnel.',
+        'La progression et les pins ne sont stockés que dans ce navigateur. Effacer les données du site supprime les deux : exportez d’abord dans l’onglet « Data ». L’export et l’import les transfèrent aussi sur un second appareil.',
+        'Hors ligne, cela ne marche qu’après la première visite, et seulement avec les parties de la carte que vous avez déjà consultées.',
+        'L’interface existe en allemand et en anglais. Les noms issus du jeu restent en version originale.'
+      ],
+      it: [
+        'La mappa conosce solo ciò che la community ha inserito. Mancano ancora molti negozi e oggetti da collezione, e la posizione dei luoghi fissi è spesso solo approssimativa. Ciò che manca lo aggiungi come pin personale.',
+        'Progressi e pin restano solo in questo browser. Cancellando i dati del sito si perdono entrambi: esporta prima nella scheda «Data». Con esportazione e importazione passano anche su un secondo dispositivo.',
+        'Offline funziona solo dopo la prima visita, e solo con le parti della mappa che hai già guardato.',
+        'L’interfaccia è in tedesco e in inglese. I nomi del gioco restano in originale.'
+      ],
+      nl: [
+        'De kaart kent alleen wat de community heeft ingevoerd. Veel winkels en verzamelobjecten ontbreken nog, en de ligging van de vaste plekken is vaak maar bij benadering. Wat ontbreekt, voeg je toe als eigen pin.',
+        'Voortgang en pins staan alleen in deze browser. Wis je de sitegegevens, dan verdwijnen allebei: exporteer eerst in het tabblad „Data”. Met exporteren en importeren zet je ze ook op een tweede apparaat.',
+        'Offline werkt het pas na het eerste bezoek, en alleen met de delen van de kaart die je al hebt bekeken.',
+        'De interface is er in het Duits en Engels. Namen uit het spel blijven in het origineel.'
+      ],
+      pl: [
+        'Mapa zna tylko to, co wpisała społeczność. Wielu sklepów i znajdziek jeszcze brakuje, a położenie stałych miejsc bywa tylko przybliżone. To, czego brakuje, dodajesz jako własny pin.',
+        'Postęp i piny są tylko w tej przeglądarce. Wyczyszczenie danych witryny usuwa jedno i drugie: najpierw wyeksportuj je na karcie „Data”. Eksport i import przenoszą je też na drugie urządzenie.',
+        'Offline działa dopiero po pierwszej wizycie i tylko z tymi częściami mapy, które już oglądano.',
+        'Interfejs jest po niemiecku i po angielsku. Nazwy z gry zostają w oryginale.'
+      ],
+      pt: [
+        'O mapa só conhece o que a comunidade cadastrou. Muitas lojas e colecionáveis ainda faltam, e a posição dos lugares fixos costuma ser só aproximada. O que falta você adiciona como pin próprio.',
+        'Progresso e pins ficam só neste navegador. Limpar os dados do site apaga os dois: exporte antes na aba “Data”. Exportar e importar também levam tudo para um segundo dispositivo.',
+        'Offline só funciona após a primeira visita, e apenas com as partes do mapa que você já viu.',
+        'A interface existe em alemão e inglês. Os nomes do jogo ficam no original.'
+      ],
+      tr: [
+        'Harita yalnızca topluluğun girdiklerini bilir. Birçok dükkân ve koleksiyon öğesi hâlâ eksik, sabit yerlerin konumu da çoğu zaman yaklaşıktır. Eksik olanı kendi pininiz olarak eklersiniz.',
+        'İlerleme ve pinler yalnızca bu tarayıcıda durur. Site verilerini silmek ikisini de siler: önce “Data” sekmesinden dışa aktarın. İkinci bir cihaza da dışa ve içe aktarma ile taşınırlar.',
+        'Çevrimdışı çalışma ancak ilk ziyaretten sonra mümkündür, o da yalnızca haritanın daha önce baktığınız bölümleriyle.',
+        'Arayüz Almanca ve İngilizce olarak sunuluyor. Oyundaki adlar orijinal hâliyle kalır.'
+      ],
+      ru: [
+        'Карта знает только то, что внесло сообщество. Многих магазинов и коллекционных предметов пока нет, а расположение постоянных мест часто приблизительное. Чего не хватает, добавьте своей меткой.',
+        'Прогресс и метки хранятся только в этом браузере. Если очистить данные сайта, пропадёт и то и другое: сначала сделайте экспорт во вкладке «Data». На второе устройство их тоже переносят экспорт и импорт.',
+        'Офлайн всё работает только после первого посещения и только с теми частями карты, которые вы уже открывали.',
+        'Интерфейс есть на немецком и английском. Названия из игры остаются в оригинале.'
+      ],
+      hi: [
+        'नक्शा सिर्फ़ वही जानता है जो कम्युनिटी ने दर्ज किया है। कई दुकानें और जमा करने की चीज़ें अभी नहीं हैं, और तय जगहों की स्थिति अक्सर बस अंदाज़न होती है। जो कम है उसे आप अपने पिन के रूप में जोड़ें।',
+        'प्रगति और पिन सिर्फ़ इसी ब्राउज़र में रहते हैं। साइट का डेटा मिटाने पर दोनों मिट जाते हैं: पहले “Data” टैब में एक्सपोर्ट कर लें। दूसरे डिवाइस पर भी वे एक्सपोर्ट और इंपोर्ट से ही पहुँचते हैं।',
+        'ऑफ़लाइन यह पहली विज़िट के बाद ही चलता है, और वह भी सिर्फ़ नक्शे के उन हिस्सों के साथ जिन्हें आप पहले देख चुके हैं।',
+        'इंटरफ़ेस जर्मन और अंग्रेज़ी में है। खेल के नाम मूल रूप में ही रहते हैं।'
+      ],
+      zh: [
+        '地图只知道社区录入的内容。很多商店和收集品还没有，固定地点的位置也常常只是大致的。缺的部分，你可以自己加标记。',
+        '进度和标记只保存在这个浏览器里。清除网站数据会把两者一起删掉：请先在“Data”标签页里导出。导出再导入，也能把它们带到第二台设备上。',
+        '只有首次访问之后才能离线使用，而且只能用你已经看过的那部分地图。',
+        '界面有德语和英语两种。游戏里的名称保持原样。'
+      ],
+      ja: [
+        '地図が知っているのは、コミュニティが登録した内容だけです。多くの店や収集アイテムがまだ載っておらず、固定の場所の位置もおおよそのことが多いです。足りないものは、自分のピンとして追加してください。',
+        '進捗とピンは、このブラウザの中にだけ保存されます。サイトのデータを消すと両方とも消えるので、先にタブ「Data」でエクスポートしてください。別の端末へも、エクスポートとインポートで移せます。',
+        'オフラインで使えるのは初回アクセスのあとだけで、すでに見たことのある部分の地図に限られます。',
+        '画面は、ドイツ語と英語で使えます。ゲームの中の名前は原文のままです。'
+      ],
+      ko: [
+        '지도는 커뮤니티가 입력한 내용만 압니다. 많은 상점과 수집 요소가 아직 빠져 있고, 고정 장소의 위치도 대략적인 경우가 많습니다. 빠진 것은 내 핀으로 추가하세요.',
+        '진행 상황과 핀은 이 브라우저에만 저장됩니다. 사이트 데이터를 지우면 둘 다 사라지니, 먼저 “Data” 탭에서 내보내기를 하세요. 다른 기기로도 내보내기와 가져오기로 옮길 수 있습니다.',
+        '오프라인은 첫 방문 후에만 되고, 이미 본 지도 부분에서만 작동합니다.',
+        '화면은 독일어와 영어로 제공됩니다. 게임 속 이름은 원어 그대로입니다.'
+      ]
+    },
+    docs: {
+      de: 'https://github.com/Dennismit2n/auto-map#readme',
+      en: 'https://github.com/Dennismit2n/auto-map#readme',
+      es: 'https://github.com/Dennismit2n/auto-map#readme',
+      fr: 'https://github.com/Dennismit2n/auto-map#readme',
+      it: 'https://github.com/Dennismit2n/auto-map#readme',
+      nl: 'https://github.com/Dennismit2n/auto-map#readme',
+      pl: 'https://github.com/Dennismit2n/auto-map#readme',
+      pt: 'https://github.com/Dennismit2n/auto-map#readme',
+      tr: 'https://github.com/Dennismit2n/auto-map#readme',
+      ru: 'https://github.com/Dennismit2n/auto-map#readme',
+      hi: 'https://github.com/Dennismit2n/auto-map#readme',
+      zh: 'https://github.com/Dennismit2n/auto-map#readme',
+      ja: 'https://github.com/Dennismit2n/auto-map#readme',
+      ko: 'https://github.com/Dennismit2n/auto-map#readme'
+    }
+  },
   streckenblitz: {
     purpose: {
       de: 'Für alle, die zwischendurch ein paar Runden drehen wollen: am Rechner mit Tasten oder Gamepad, am Handy und Tablet mit den Fingern. Streckenblitz ist ein Formelrennen mit Blick von hinter dem Auto, auf einem kleinen Pixelraster mit vollen Farben, wie die frühen Rennspiele, nur in der Abenddämmerung und ohne einen einzigen Blitz. Drei Strecken, sieben Gegner mit eigenem Fahrstil und ein Zeitfahren mit Rekord je Strecke. In den Einstellungen gibt es dieselben Sehhilfen wie überall in der Werkstatt. Dein Browser merkt sich nur Sprache, Ton, Strecke, Darstellung und deine Bestzeiten.',

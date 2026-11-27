@@ -2331,6 +2331,25 @@ var NEWS = {
       ko: '첫 공개. Kugelblitz는 브라우저에서 하는 핀볼로, 작업실과 같은 모습으로 그렸습니다. 판, 나사, 오로라까지 있습니다. 미션 5개, 등급 6개, 잭팟이 있는 멀티볼 ‘폭풍우’, 그리고 순위표가 있습니다. 컴퓨터에서는 키로, 휴대폰과 태블릿에서는 손가락으로 합니다. 물리 엔진이 한 단계를 아주 잘게 나누어 어떤 볼도 플리퍼를 뚫고 지나가지 않습니다. 소리도 없고 번쩍임도 한 번도 없으며, 조명 밝기는 직접 정합니다. 14개 언어, 5가지 화면 모드, 앱으로 설치할 수 있고 첫 방문 후에는 오프라인에서도 작동합니다.'
     }
   ],
+  automap: [
+    {
+      date: '2026-11-27',
+      de: 'Neu in der Werkstatt: Gee Tee Auto-MAP+, meine inoffizielle Karte und Checkliste für GTA VI. Orte und Läden aus gtadb.org, die 100-%-Liste, Missionen, Nachschlagen, eigene Pins und ein Spoiler-Schalter nach Kapitel. Dazu Hoher Kontrast, Farbenblind und Umgekehrte Farben wie in den anderen Werkzeugen. Nicht verbunden mit Rockstar Games oder Take-Two.',
+      en: 'New in the workshop: Gee Tee Auto-MAP+, my unofficial map and checklist for GTA VI. Places and shops from gtadb.org, the 100% list, missions, a look-up section, your own pins and a spoiler switch by chapter. Plus high contrast, color-blind and inverted colors like in the other tools. Not affiliated with Rockstar Games or Take-Two.',
+      es: 'Novedad en el taller: Gee Tee Auto-MAP+, mi mapa y lista de control no oficiales de GTA VI. Lugares y tiendas de gtadb.org, la lista del 100 %, misiones, un apartado de consulta, tus propios pins y un interruptor de spoilers por capítulo. Además alto contraste, daltonismo y colores invertidos, como en las demás herramientas. No afiliado a Rockstar Games ni a Take-Two.',
+      fr: 'Nouveau à l’atelier : Gee Tee Auto-MAP+, ma carte et ma liste de suivi non officielles pour GTA VI. Lieux et boutiques de gtadb.org, la liste des 100 %, les missions, une section de consultation, vos propres pins et un interrupteur anti-spoiler par chapitre. Avec en plus contraste élevé, daltonisme et couleurs inversées, comme dans les autres outils. Sans lien avec Rockstar Games ni Take-Two.',
+      it: 'Novità nel laboratorio: Gee Tee Auto-MAP+, la mia mappa e checklist non ufficiali per GTA VI. Luoghi e negozi da gtadb.org, la lista del 100 %, missioni, una sezione di consultazione, i tuoi pin e un interruttore spoiler per capitolo. Inoltre alto contrasto, daltonismo e colori invertiti come negli altri strumenti. Non affiliato a Rockstar Games o Take-Two.',
+      nl: 'Nieuw in de werkplaats: Gee Tee Auto-MAP+, mijn onofficiële kaart en checklist voor GTA VI. Plekken en winkels van gtadb.org, de 100%-lijst, missies, een opzoekgedeelte, je eigen pins en een spoilerschakelaar per hoofdstuk. Plus hoog contrast, kleurenblindmodus en omgekeerde kleuren zoals in de andere tools. Niet verbonden met Rockstar Games of Take-Two.',
+      pl: 'Nowość w warsztacie: Gee Tee Auto-MAP+, moja nieoficjalna mapa i lista kontrolna do GTA VI. Miejsca i sklepy z gtadb.org, lista 100%, misje, sekcja wyszukiwania, własne piny i przełącznik spoilerów według rozdziału. Do tego wysoki kontrast, tryb dla daltonistów i odwrócone kolory, jak w innych narzędziach. Bez związku z Rockstar Games i Take-Two.',
+      pt: 'Novidade na oficina: Gee Tee Auto-MAP+, meu mapa e checklist não oficiais de GTA VI. Lugares e lojas do gtadb.org, a lista dos 100%, missões, uma seção de consulta, seus próprios pins e um interruptor de spoilers por capítulo. Além disso alto contraste, daltonismo e cores invertidas, como nas outras ferramentas. Sem vínculo com a Rockstar Games ou a Take-Two.',
+      tr: 'Atölyede yeni: Gee Tee Auto-MAP+, GTA VI için resmî olmayan haritam ve kontrol listem. gtadb.org’dan yerler ve dükkânlar, %100 listesi, görevler, bir arama bölümü, kendi pinleriniz ve bölüme göre spoiler anahtarı. Ayrıca diğer araçlardaki gibi yüksek kontrast, renk körlüğü ve ters renkler. Rockstar Games veya Take-Two ile bağlantılı değil.',
+      ru: 'Новое в мастерской: Gee Tee Auto-MAP+, моя неофициальная карта и чек-лист для GTA VI. Места и магазины с gtadb.org, список 100%, миссии, раздел поиска, свои метки и переключатель спойлеров по главам. А ещё высокая контрастность, режим для дальтоников и инвертированные цвета, как в других инструментах. Не связано с Rockstar Games и Take-Two.',
+      hi: 'वर्कशॉप में नया: Gee Tee Auto-MAP+, GTA VI के लिए मेरा ग़ैर-आधिकारिक नक्शा और चेकलिस्ट। gtadb.org की जगहें और दुकानें, 100% सूची, मिशन, खोजने का हिस्सा, आपके अपने पिन और चैप्टर के हिसाब से स्पॉइलर स्विच। साथ में दूसरे टूल की तरह हाई कॉन्ट्रास्ट, कलर-ब्लाइंड मोड और उलटे रंग। Rockstar Games या Take-Two से कोई संबंध नहीं।',
+      zh: '工作室新作：Gee Tee Auto-MAP+，我做的 GTA VI 非官方地图和清单。有来自 gtadb.org 的地点和商店、100% 清单、任务、查询栏目、你自己的标记，还有按章节防剧透的开关。另外和其他工具一样提供高对比度、色盲模式和反色。与 Rockstar Games 或 Take-Two 无关。',
+      ja: '工房に新作が入りました。Gee Tee Auto-MAP+、GTA VI の自作の非公式マップとチェックリストです。gtadb.org の場所や店、100%リスト、ミッション、調べるコーナー、自分のピン、章ごとのネタバレスイッチがあります。ほかのツールと同じく、ハイコントラスト、色覚サポート、色の反転も使えます。Rockstar Games や Take-Two とは関係ありません。',
+      ko: '작업실에 새 도구가 들어왔습니다. GTA VI용 제 비공식 지도와 체크리스트 Gee Tee Auto-MAP+입니다. gtadb.org의 장소와 상점, 100% 목록, 미션, 찾아보기 코너, 내 핀, 챕터별 스포일러 스위치가 있습니다. 다른 도구처럼 고대비, 색약 모드, 색 반전도 쓸 수 있습니다. Rockstar Games나 Take-Two와는 무관합니다.'
+    }
+  ],
   streckenblitz: [
     {
       date: '2026-11-18',

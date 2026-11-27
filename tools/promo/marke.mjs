@@ -219,6 +219,10 @@ const ICONS = {
   <rect x="12.5" y="15.5" width="10" height="2.4" rx="1.2" fill="#e08ad0" opacity="0.6"/>
   <rect x="12.5" y="20.5" width="12" height="2.4" rx="1.2" fill="#e08ad0" opacity="0.6"/>
   <rect x="12.5" y="30.2" width="12" height="3.4" rx="1.7" fill="#e08ad0"/>`,
+  /* automap.svg (das Symbol der App, eigene Zeichnung) zeichnet auf 64, hier auf 48 verkleinert:
+   * Kartennadel im Verlauf des Vice-Abends mit Haken auf nachtvioletter Platte. Die Verläufe
+   * tragen den Vorsatz am-, weil die Banner viele Symbole in einem Bild zeigen. */
+  automap: `<g transform="scale(0.75)"><defs><linearGradient id="am-v" x1="0" y1="0" x2="0.25" y2="1"><stop offset="0" stop-color="#3c5fce"/><stop offset=".22" stop-color="#4840c0"/><stop offset=".42" stop-color="#9d4cc8"/><stop offset=".62" stop-color="#d834bb"/><stop offset=".82" stop-color="#fd7582"/><stop offset="1" stop-color="#fd934b"/></linearGradient><radialGradient id="am-a" cx=".3" cy=".25" r=".8"><stop offset="0" stop-color="#4a1b68"/><stop offset="1" stop-color="#4a1b68" stop-opacity="0"/></radialGradient><radialGradient id="am-s" cx=".66" cy=".3" r=".78"><stop offset="0" stop-color="#fff"/><stop offset=".5" stop-color="#f1e4bc"/><stop offset="1" stop-color="#7a6226"/></radialGradient></defs><rect width="64" height="64" rx="12" fill="#1c002c"/><rect width="64" height="64" rx="12" fill="url(#am-a)"/><rect x="5.5" y="5.5" width="53" height="53" fill="none" stroke="#9a8bd0" stroke-opacity=".45" stroke-width=".7"/><g fill="url(#am-s)"><circle cx="8.75" cy="8.75" r="1.5"/><circle cx="55.25" cy="8.75" r="1.5"/><circle cx="8.75" cy="55.25" r="1.5"/><circle cx="55.25" cy="55.25" r="1.5"/></g><path d="M32 13c-8.75 0-15.5 6.5-15.5 15 0 10.75 15.5 24 15.5 24s15.5-13.25 15.5-24c0-8.5-6.75-15-15.5-15z" fill="url(#am-v)"/><circle cx="32" cy="28.25" r="5.75" fill="#1c002c"/><path d="M29.25 28.25l1.9 1.9 3.6-3.9" fill="none" stroke="#8bc5c9" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"/></g>`,
   gaming: `<defs><linearGradient id="gaming-verlauf" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#ff2bd6"/><stop offset="0.36" stop-color="#ff3b5c"/><stop offset="0.68" stop-color="#2f8bff"/><stop offset="1" stop-color="#33ff88"/></linearGradient></defs>
   <rect x="2" y="2" width="44" height="44" rx="11" fill="#26262b"/>
   <path d="M16.5 15.5h15a8 8 0 0 1 7.8 6.2l2 8.9a4.3 4.3 0 0 1-7.3 3.8l-3.4-3.7h-13.2l-3.4 3.7a4.3 4.3 0 0 1-7.3-3.8l2-8.9a8 8 0 0 1 7.8-6.2z" fill="none" stroke="url(#gaming-verlauf)" stroke-width="2.6" stroke-linejoin="round"/>
@@ -898,6 +902,36 @@ export const TOOLS = [
     hatSeite: false,
   },
   {
+    /* Eingetragen am 27.11.2026 mit der Kachel (hinter Fadenkreuz, auf der Gaming-Seite an
+     * erster Stelle, Dennis' Wahl). Farben wie --automap-flow der Startseite, dunkle
+     * Fassung: Blau, Violett, Magenta, Koralle und Orange aus dem Logo der App, Vollton
+     * ist das Magenta. Name im Verlauf wie auf der Kachel. Auf den Bildern steht nur das
+     * eigene Symbol, kein Bild und kein Logo aus dem Spiel, und jedes Bild sagt
+     * „inoffiziell, nicht verbunden mit Rockstar Games oder Take-Two“ (claimDe steht auf
+     * allen Karten-Formaten und dem Twitch-Panel, dazu Story 1 und 2; Story 3 ist nur die
+     * Aufforderung mit dem Link). In den Zusagen stünde der Satz doppelt und bräche um. */
+    slug: 'auto-map',
+    name: 'Gee Tee Auto-MAP+',
+    icon: 'automap',
+    farbe: '#FF8DE5',
+    flow: 'linear-gradient(100deg, #80A3FF, #D58FFF, #FF8DE5, #FF9198, #FF9A56)',
+    nameFlow: true,
+    claimDe: 'Inoffizielle Karte für GTA VI, nicht verbunden mit Rockstar Games oder Take-Two.',
+    claimEn: 'Unofficial map for GTA VI',
+    zusagen: ['Kostenlos', 'ohne Konto', 'offline nach dem ersten Besuch'],
+    url: 'dennismit2n.github.io/auto-map',
+    story: [
+      { ober: 'Mitten im Spiel', gross: 'Wo war das nochmal?', unter: 'Orte, Läden, 100-%-Liste und eigene Pins auf einer Karte. Inoffiziell, nicht verbunden mit Rockstar Games oder Take-Two.' },
+      { ober: 'So geht es', gross: 'Kapitel wählen, suchen, abhaken.', unter: 'Ein Schalter hält alles spoilerfrei bis zu deinem Kapitel. Dein Fortschritt liegt nur in deinem Browser, ohne Konto. Inoffiziell, nicht verbunden mit Rockstar Games oder Take-Two.' },
+      { ober: 'Kostenlos, ohne Anmeldung', gross: 'Jetzt reinschauen', unter: 'dennismit2n.github.io/auto-map' },
+    ],
+    /* Kein Verteilen: tools/live-stellen.mjs der App leert das Auslieferungs-Repo bei
+     * jedem Lauf und kopiert nur die App-Dateien, und die App trägt bewusst kein
+     * og:image (noindex). Die Bilder bleiben lokal. */
+    repo: null,
+    hatSeite: false,
+  },
+  {
     slug: 'gaming',
     name: 'Gaming',
     icon: 'gaming',
@@ -909,15 +943,15 @@ export const TOOLS = [
     nameFlow: true,
     claimDe: 'Guides und Werkzeuge fürs Zocken.',
     claimEn: 'Guides and tools for gaming',
-    /* Keine Zusagen im üblichen Sinn, sondern die drei Spiele: das ist die
+    /* Keine Zusagen im üblichen Sinn, sondern die vier Spiele: das ist die
      * Information, die beim Scrollen zählt. */
-    zusagen: ['Minecraft', 'Borderlands 4', 'Modern Warfare 4'],
+    zusagen: ['GTA VI', 'Minecraft', 'Borderlands 4', 'Modern Warfare 4'],
     url: 'dennismit2n.github.io/gaming.html',
-    /* Die drei Icons der Gaming-Seite, auf den Karten unter dem Namen. */
-    unterIcons: ['craftionary', 'bl4', 'mw4'],
+    /* Die vier Icons der Gaming-Seite, auf den Karten unter dem Namen (seit 27.11.2026 mit Gee Tee Auto-MAP+ vorn). */
+    unterIcons: ['automap', 'craftionary', 'bl4', 'mw4'],
     story: [
-      { ober: 'Minecraft, Borderlands 4, MW4', gross: 'Wie ging nochmal das Rezept?', unter: 'Mitten im Spiel raus zum Browser und suchen, bis man es endlich hat.' },
-      { ober: 'So geht es', gross: 'Öffnen, nachschlagen, weiterspielen.', unter: 'Craftionary für Minecraft, das Vault-Handbuch für Borderlands 4 und die Rüstkammer für Modern Warfare 4. Am Handy und am Rechner, installierbar.' },
+      { ober: 'GTA VI, Minecraft, Borderlands 4, MW4', gross: 'Wie ging nochmal das Rezept?', unter: 'Mitten im Spiel raus zum Browser und suchen, bis man es endlich hat.' },
+      { ober: 'So geht es', gross: 'Öffnen, nachschlagen, weiterspielen.', unter: 'Eine inoffizielle Karte für GTA VI, Craftionary für Minecraft, das Vault-Handbuch für Borderlands 4 und die Rüstkammer für Modern Warfare 4. Am Handy und am Rechner, installierbar.' },
       { ober: 'Kostenlos, ohne Anmeldung', gross: 'Jetzt reinschauen', unter: 'dennismit2n.github.io/gaming.html' },
     ],
     /* Die Gaming-Seite liegt im Startseiten-Repo, Craftionary im eigenen.
@@ -927,7 +961,7 @@ export const TOOLS = [
   },
 ];
 
-/* Reihenfolge der Kacheln auf der Startseite (Stand 17.11.2026 abends, index.html),
+/* Reihenfolge der Kacheln auf der Startseite (Stand 27.11.2026, index.html),
  * für die Icon-Reihe der Banner. Der Zählwerk Ticker hat keine eigene Kachel,
  * die Besucher-Ticker App ist nur eine Mini-Kachel. */
 export const KACHELN = [
@@ -935,6 +969,7 @@ export const KACHELN = [
   'wingetarium', 'fontart-demo', 'prismatical', 'spectroton', 'anagrammaton', 'shrinkling',
   'wifi-qr', 'heizwarte', 'hourbridge', 'follower-log', 'besucher-ticker', 'gaming',
   'zaehlwerk', 'pocketsum', 'collective-calc', 'dreh-das-rad', 'bigday', 'fadenkreuz',
+  'auto-map',
 ];
 
 /* Beschlag der Kacheln wie auf der Startseite (css/style.css, --schraube-1 bis -4,

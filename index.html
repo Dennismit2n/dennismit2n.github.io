@@ -37,7 +37,7 @@
   <!-- Die Überschriftenschrift wird auf jeder Seite und in jeder Sprache gebraucht
        (mindestens für den Markennamen), also früh anstoßen statt erst nach der CSS. -->
   <link rel="preload" href="./assets/fonts/fraunces/fraunces-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="./css/style.css?v=2026-11-17b">
+  <link rel="stylesheet" href="./css/style.css?v=2026-11-27">
   <!-- Darstellung vor dem ersten Bild: die gemeinsame Wahl aller Werkzeuge
        (werkstatt.darstellung, sonst der alte Schlüssel), sonst entscheidet das
        System per CSS. data-vision trägt Hoher Kontrast, Farbenblind und Umkehr;
@@ -439,10 +439,10 @@
             <img src="./assets/gaming.svg" alt="" width="44" height="44">
             <span class="tool-name" id="name-gaming">Gaming</span>
           </span>
-          <span class="tool-desc" data-i18n="gamingDesc">Guides, handbooks and tools for gaming: Minecraft, Borderlands 4, Modern Warfare 4, my pinball game Kugelblitz, my racing game Streckenblitz and more to come.</span>
+          <span class="tool-desc" data-i18n="gamingDesc">Guides, handbooks and tools for gaming: GTA VI, Minecraft, Borderlands 4, Modern Warfare 4, my pinball game Kugelblitz, my racing game Streckenblitz and more to come.</span>
           <span class="tool-meta" data-i18n="gamingMeta">Its own page · guides and tools · more to come</span>
           <a class="tool-open" data-count="kachel-gaming" id="open-gaming" aria-labelledby="open-gaming name-gaming" href="./gaming.html"><span data-i18n="openTool">Open</span> <span class="arrow" aria-hidden="true">→</span></a>
-          <span class="tool-mini" data-tool="kugelblitz streckenblitz craftionary vault ruestkammer fadenkreuz">
+          <span class="tool-mini" data-tool="automap kugelblitz streckenblitz craftionary vault ruestkammer fadenkreuz">
             <a href="./werkstatt.html#craftionary" data-count="kachel-gaming-news"><span data-i18n="secNews">News</span> <span class="tool-mini-date"></span></a>
             <a href="https://github.com/Dennismit2n/dennismit2n.github.io#gaming-page" rel="noopener" data-count="kachel-gaming-readme" data-i18n="secReadme">README</a>
           </span>
@@ -547,6 +547,26 @@
             <a class="tool-mini-lang-only" data-lang-only="en" href="https://github.com/Dennismit2n/fadenkreuz#readme" rel="noopener" data-count="kachel-fadenkreuz-readme" data-i18n="secReadme">README</a>
           </span>
         </div>
+        <!-- Gee Tee Auto-MAP+ (27.11.2026, hinter Fadenkreuz, auf gaming.html an erster
+             Stelle, Dennis' Wahl): inoffizielle Karte für GTA VI. Name und Kappe im Verlauf
+             des Vice-Abends, siehe --automap-flow in style.css. Auf der Kachel steht nur das
+             eigene Symbol, kein Bild und kein Logo aus dem Spiel. Die README gibt es nur
+             einmal (deutsch, im Auslieferungs-Repo auto-map), darum ein Link ohne Sprachweiche. -->
+        <div class="tool-card tool-automap">
+          <span class="tool-head">
+            <img src="./assets/automap.svg" alt="" width="44" height="44">
+            <span class="tool-name" id="name-automap">Gee Tee Auto-MAP+</span>
+          </span>
+          <span class="tool-desc" data-i18n="automapDesc">My unofficial map and checklist for GTA VI. Places, shops, the 100% list and your own pins, spoiler free up to your chapter.</span>
+          <span class="tool-meta" data-i18n="automapMeta">In your browser · unofficial, not affiliated with Rockstar Games or Take-Two · German and English · offline after the first visit</span>
+          <a class="tool-open" data-count="kachel-automap" id="open-automap" aria-labelledby="open-automap name-automap" href="https://dennismit2n.github.io/auto-map/"><span data-i18n="openTool">Open</span> <span class="arrow" aria-hidden="true">→</span></a>
+          <span class="tool-mini" data-tool="automap">
+            <a href="./werkstatt.html#automap-neuigkeiten" data-count="kachel-automap-news"><span data-i18n="secNews">News</span> <span class="tool-mini-date"></span></a>
+            <a href="./werkstatt.html#automap-anleitung" data-count="kachel-automap-anleitung" data-i18n="secGuide">Guide</a>
+            <a href="./werkstatt.html#automap-bilder" data-count="kachel-automap-bilder" data-i18n="secShots">Screenshots</a>
+            <a href="https://github.com/Dennismit2n/auto-map#readme" rel="noopener" data-count="kachel-automap-readme" data-i18n="secReadme">README</a>
+          </span>
+        </div>
         <!-- Zwei Platzhalter auf Dennis' Ansage (13.09.2026). Bewusst OHNE
              .tool-open und ohne Mini-Kacheln: es gibt nichts zu oeffnen, und ein
              Knopf, der ins Leere fuehrt, ist schlimmer als keiner. Deshalb tragen
@@ -601,9 +621,9 @@
      Als eigenes Skript-Tag hielt es das Übersetzen noch eine halbe Sekunde
      auf; main.js holt es deshalb erst danach. data-news trägt die Adresse
      samt ?v=-Stempel. -->
-<script src="./js/i18n.js?v=2026-11-19" fetchpriority="high"></script>
+<script src="./js/i18n.js?v=2026-11-27" fetchpriority="high"></script>
 <script src="./js/dates.js?v=2026-09-14" fetchpriority="high"></script>
 <script src="./js/header.js?v=2026-11-12h" fetchpriority="high"></script>
-<script src="./js/main.js?v=2026-11-12h" fetchpriority="high" data-news="./js/news.js?v=2026-11-19"></script>
+<script src="./js/main.js?v=2026-11-12h" fetchpriority="high" data-news="./js/news.js?v=2026-11-27"></script>
 </body>
 </html>

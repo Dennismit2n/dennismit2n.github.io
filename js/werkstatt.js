@@ -29,7 +29,7 @@
     { key: 'ram', name: 'Real_RAM_cooler', icon: './assets/ramcooler.svg',
       url: 'https://github.com/Dennismit2n/Real_RAM_cooler/releases/latest', ctaKey: 'downloadTool' },
     // Kugelblitz steht wie auf der Startseite auf Platz 4, auf gaming.html
-    // dagegen an erster Stelle; einen Abschnitt gibt es nur einmal.
+    // seit 27.11.2026 an zweiter Stelle hinter Gee Tee Auto-MAP+; einen Abschnitt gibt es nur einmal.
     { key: 'kugelblitz', name: 'Kugelblitz', icon: './assets/kugelblitz.svg',
       url: 'https://dennismit2n.github.io/kugelblitz/', ctaKey: 'openTool' },
     // Streckenblitz seit 17.11.2026 auf Platz 5 wie auf der Startseite, auf
@@ -79,7 +79,11 @@
     { key: 'bigday', name: 'bigday', icon: './assets/bigday.svg',
       url: 'https://dennismit2n.github.io/bigday/', ctaKey: 'openTool' },
     { key: 'fadenkreuz', name: 'Fadenkreuz', icon: './assets/fadenkreuz.svg',
-      url: 'https://github.com/Dennismit2n/fadenkreuz/releases/latest', ctaKey: 'downloadTool' }
+      url: 'https://github.com/Dennismit2n/fadenkreuz/releases/latest', ctaKey: 'downloadTool' },
+    // Gee Tee Auto-MAP+ seit 27.11.2026 hinter Fadenkreuz wie auf der Startseite,
+    // auf gaming.html an erster Stelle.
+    { key: 'automap', name: 'Gee Tee Auto-MAP+', icon: './assets/automap.svg',
+      url: 'https://dennismit2n.github.io/auto-map/', ctaKey: 'openTool' }
   ];
 
   var navList = document.getElementById('wkNavList');
