@@ -3218,6 +3218,23 @@ var NEWS = {
   // Werkstatt-Mods (mods.html), keine GitHub-Releases, Versionen stehen im Text.
   mods: [
     {
+      date: '2026-11-30',
+      de: 'Wächter 0.3.1: Die Agenten-Bremse gibt den Platz eines Subagenten frei, sobald er endet, auch wenn er an einem Nutzungslimit oder einer Abo-Meldung stirbt. Vorher zählten solche Agenten eines Workflows bis eine Stunde nach ihrem Start weiter und sperrten neue Starts.',
+      en: 'Guard 0.3.1: the agent brake frees a subagent’s slot as soon as it ends, even when it dies at a usage limit or a subscription error. Before, such workflow agents kept counting until an hour after their start and blocked new starts.',
+      es: 'El guardián 0.3.1: el freno de agentes libera la plaza de un subagente en cuanto termina, aunque se detenga por un límite de uso o un aviso de la suscripción. Antes, esos agentes de un workflow seguían contando hasta una hora después de arrancar y bloqueaban nuevos arranques.',
+      fr: 'Le gardien 0.3.1 : le frein à agents libère la place d’un sous-agent dès qu’il se termine, même s’il s’arrête sur une limite d’utilisation ou un message d’abonnement. Avant, ces agents d’un workflow comptaient encore jusqu’à une heure après leur démarrage et bloquaient les nouveaux lancements.',
+      it: 'Guardiano 0.3.1: il freno degli agenti libera il posto di un subagente appena finisce, anche quando si ferma per un limite di utilizzo o un avviso dell’abbonamento. Prima questi agenti di un workflow continuavano a contare fino a un’ora dopo l’avvio e bloccavano i nuovi avvii.',
+      nl: 'Wachter 0.3.1: de agentenrem geeft de plek van een subagent vrij zodra die stopt, ook als hij strandt op een gebruikslimiet of een abonnementsmelding. Eerder telden zulke agents van een workflow door tot een uur na hun start en blokkeerden ze nieuwe starts.',
+      pl: 'Strażnik 0.3.1: hamulec agentów zwalnia miejsce subagenta, gdy tylko ten się skończy, także wtedy, gdy zatrzyma się na limicie użycia albo komunikacie o subskrypcji. Wcześniej takie agenty workflow liczyły się jeszcze przez godzinę od startu i blokowały nowe starty.',
+      pt: 'O guardião 0.3.1: o travão de agentes liberta o lugar de um subagente assim que ele termina, mesmo quando para num limite de utilização ou numa mensagem da subscrição. Antes, esses agentes de um workflow continuavam a contar até uma hora depois de arrancarem e bloqueavam novos arranques.',
+      tr: 'Bekçi 0.3.1: Ajan freni, bir alt ajan biter bitmez yerini boşaltır, kullanım sınırına ya da abonelik uyarısına takılıp dursa bile. Önceden bir workflow’un bu tür ajanları başladıktan sonra bir saat boyunca sayılmaya devam ediyor ve yeni başlatmaları engelliyordu.',
+      ru: 'Страж 0.3.1: тормоз агентов освобождает место субагента, как только тот заканчивает, даже если он упёрся в лимит использования или сообщение о подписке. Раньше такие агенты workflow продолжали считаться ещё час после запуска и блокировали новые запуски.',
+      hi: 'प्रहरी 0.3.1: एजेंट ब्रेक किसी सब-एजेंट की जगह उसके ख़त्म होते ही खाली कर देता है, तब भी जब वह उपयोग सीमा या सदस्यता संदेश पर रुक जाए। पहले workflow के ऐसे एजेंट शुरू होने के एक घंटे बाद तक गिने जाते रहते थे और नए एजेंट शुरू नहीं होने देते थे।',
+      zh: '守卫 0.3.1：代理刹车会在子代理结束时立即释放它的名额，即使它是因用量上限或订阅提示而停下的。此前，workflow 中的这类代理在启动后一小时内仍被计数，并阻止新的启动。',
+      ja: 'ガード 0.3.1：エージェントブレーキは、サブエージェントが終わった時点でその枠を空けます。利用上限やサブスクリプションのエラーで止まった場合も同じです。これまでは、そうしたワークフローのエージェントが起動から1時間後まで数えられ続け、新しい起動を止めていました。',
+      ko: '가드 0.3.1: 에이전트 브레이크가 서브에이전트가 끝나는 즉시 자리를 비워 줘요. 사용 한도나 구독 오류로 멈춘 경우에도요. 전에는 워크플로의 이런 에이전트가 시작 후 한 시간까지 계속 세어져서 새 시작을 막았어요.',
+    },
+    {
       date: '2026-11-17',
       de: 'Ampel 0.2.0 wird auch rot, wenn Claude am Ende einer Antwort „Geprüft:“ meldet, ohne dass im Zug ein prüfendes Werkzeug lief (Befehl, Test, Lesen, Suche, Browser, Agent): Grün gibt es nur mit Nachweis.',
       en: 'Ampel 0.2.0 also turns red when Claude ends a reply with “Verified:” although no checking tool ran in that turn (command, test, reading, search, browser, agent): green only comes with proof.',
