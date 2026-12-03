@@ -1,30 +1,59 @@
 {
+ "v": 1,
+ "week_start": "2026-12-03",
+ "week_end": "2026-12-10",
+ "reset_utc": "2026-12-10T17:00:00Z",
+ "updated": "2026-12-03T18:48:12Z",
+ "encore": {
+  "boss": "Backhive / Vile Lictor / Splashzone",
+  "where": "Backhive: Abandoned Auger Mine „The Claim“ im Dissected Plateau (Fadefields); Schnellreise zur Zadra’s Backup Plan Fast Travel Station, raus in die Höhle und rechts (Nord-Nordost) durch die Hologramm-Wand. Vile Lictor: Umbral Foundry in Windspear (Terminus Range); über die Level-Reise „Umbral Foundry“ auf der Kairos-Karte zur Fast Travel Station in Vile Lictor’s Fortress. Splashzone: Riptide Grotto in Coastal Bonescape (Fadefields); Schnellreise zum Stockroom Silo und von oben zur Arena gleiten. Der Big-Encore-Automat steht jeweils vor der Arena.",
+  "loot": [
+   "Cindershelly",
+   "Triple Bypass",
+   "Stop Gap",
+   "Blockbuster",
+   "Ruby’s Grasp",
+   "Super Soldier",
+   "Abyss",
+   "Blacksmith",
+   "Generator",
+   "Instigator",
+   "Undead Eye",
+   "Hotshot",
+   "Montage Maker",
+   "Jelly",
+   "Firewerks",
+   "Lead Balloon"
+  ],
+  "note": "Wochen-Herausforderung am Big-Encore-Automaten von Moxxi (roter Boss-Marker auf der Karte, freigeschaltet nach der Story ab UVH-Rang 1): kostet Eridium, die Bosse haben doppelte HP. Die Dedicated Legendaries fallen dann mit festen 30 %, Phosphene mit 1,5 % und Pearlescent mit 1,18 %, unabhängig vom UVH. Backhive: Cindershelly (Shield), Triple Bypass (Repkit), Stop Gap (Sniper). Vile Lictor: Blockbuster, Ruby’s Grasp, Super Soldier sowie die Class Mods Abyss (Amon), Blacksmith/Generator (Harlowe), Instigator (Rafa), Undead Eye (Vex), Hotshot (C4SH) und Montage Maker (Loveless). Splashzone: Jelly (Grenade), Firewerks, Lead Balloon (Shotgun). Tipps: Backhive und Splashzone sind Flesh (Incendiary); Vile Lictor erst Armor (Corrosive), dann Shield (Shock). Quelle: MentalMars."
+ },
+ "wildcard": {
+  "mission": "One Fell Swoop",
+  "mods": [
+   "Regenerative",
+   "Deflector",
+   "Chain Master"
+  ],
+  "reward": "G.M.R.",
+  "reward_info": "Order-Assault-Rifle, Legendary",
+  "note": "Die Belohnung ist garantiert, und du kannst die Mission die ganze Woche wiederholen, bis der Roll passt. Start: ECHO-Menü → Karte → Wildcard-Symbol unten links gedrückt halten."
+ },
  "black_market": {
-  "nr": "009",
-  "place": "Hollow Nob",
-  "area": "The Howl",
-  "region": "Fadefields",
-  "how": "Schnellreise zur Shut-Eye Keep Safehouse, dann nach Westen zur Höhle Hollow Nob; der Automat steht oben auf dem Holzsteg vor dem letzten Bereich. Voraussetzung: Mission „Savage Salvage“ abgeschlossen. Bisher nur von MentalMars bestätigt.",
+  "nr": "010",
+  "place": "Darkloam Biosphere",
+  "area": "Fade District",
+  "region": "Dominion",
+  "how": "Schnellreise zur Sumpview Falls Safehouse (Fade District), dann nach Westen zur Darkloam Biosphere; der Automat steht an der Rückwand in der großen Kuppel. Voraussetzung: „Bad Seed Part 1“ abgeschlossen und Part 2 begonnen. Bisher nur von MentalMars bestätigt.",
   "note": "Das Angebot ist bei jedem anders: 2 Legendaries in je 4 Varianten, ein Kauf pro Besuch, danach 30 Minuten Wartezeit."
  },
- "encore": {
-  "boss": "Rocken Roller",
-  "where": "Abandoned Auger Mine „Trinket Crevass“ in der Provinz Ruined Sumplands (Carcadia Burn). Schnellreise zum Judgement’s Lapse Order Silo, aus dem Fenster springen und nach Westen zum Mineneingang fahren. Der Big-Encore-Automat steht vor der Arena.",
-  "loot": [
-   "AF1000",
-   "San Saba Songbird",
-   "TK’s Wave"
-  ],
-  "note": "Wochen-Herausforderung am Big-Encore-Automaten von Moxxi vor der Arena (roter Boss-Marker auf der Karte, freigeschaltet nach der Story ab UVH-Rang 1): kostet Eridium, der Boss hat doppelte HP. Die Dedicated Legendaries fallen dann mit festen 30 % (Pearlescent 1,18 %), unabhängig vom UVH: AF1000 (Repkit), San Saba Songbird (Pistol) und TK’s Wave (Shotgun). Tipp: Zerschieß die Kristalle auf seinem Rücken, um die violette Vile-Panzerung zu brechen; gegen die rote Flesh-Leiste hilft Incendiary-Schaden. Quelle: MentalMars."
- },
- "reset_utc": "2026-12-03T17:00:00Z",
  "shift": [
   {
-   "c": "Z6RBB-9JZHB-BJJTT-JTJJT-3T5X9",
+   "c": "HX6TB-JC9HT-JTJB3-3JTTB-JWCXX",
    "r": "5 Golden Keys",
    "k": "keys",
-   "a": "2026-11-25",
-   "x": "2026-12-01"
+   "a": "2026-12-02",
+   "x": "2026-12-08",
+   "n": "gilt auch in den anderen Borderlands-Teilen"
   },
   {
    "a": "2026-09-29",
@@ -217,7 +246,7 @@
  ],
  "sources": [
   [
-   "Gearbox/MentalMars: Weekly Rotation 26.11.2026",
+   "Gearbox/MentalMars: Weekly Rotation 03.12.2026",
    "https://mentalmars.com/borderlands-4/patch-notes/"
   ],
   [
@@ -229,8 +258,16 @@
    "https://mentalmars.com/borderlands-4/gameplay/moxxis-encore/"
   ],
   [
-   "MentalMars: Rocken Roller",
-   "https://mentalmars.com/bosses-enemies/rocken-roller/"
+   "MentalMars: Backhive",
+   "https://mentalmars.com/bosses-enemies/backhive/"
+  ],
+  [
+   "MentalMars: Vile Lictor",
+   "https://mentalmars.com/bosses-enemies/vile-lictor/"
+  ],
+  [
+   "MentalMars: Splashzone",
+   "https://mentalmars.com/bosses-enemies/splashzone/"
   ],
   [
    "MentalMars: Black Market",
@@ -241,27 +278,16 @@
    "https://mentalmars.com/game-news/borderlands-4-shift-codes/"
   ],
   [
-   "GamesRadar: SHiFT-Codes",
-   "https://www.gamesradar.com/games/borderlands/borderlands-4-shift-codes-golden-keys/"
+   "TheBaseDotaku: SHiFT-Codes",
+   "https://thebasedotaku.com/codes/borderlands-4/"
   ],
   [
-   "2K: Update Notes",
-   "https://borderlands.2k.com/borderlands-4/update-notes/"
-  ]
- ],
- "updated": "2026-11-26T18:47:28Z",
- "v": 1,
- "week_end": "2026-12-03",
- "week_start": "2026-11-26",
- "wildcard": {
-  "mission": "Mob Rules",
-  "mods": [
-   "Leaking",
-   "Tricky",
-   "Ticking"
+   "TooMuchGaming: SHiFT-Codes",
+   "https://www.toomuchgaming.net/blog-news/borderlands-4-shift-codes"
   ],
-  "reward": "Sideshow",
-  "reward_info": "Tediore-Pistole, Legendary",
-  "note": "Die Belohnung ist garantiert, und du kannst die Mission die ganze Woche wiederholen, bis der Roll passt. Start: ECHO-Menü → Karte → Wildcard-Symbol unten links gedrückt halten."
- }
+  [
+   "GamesRadar: SHiFT-Codes",
+   "https://www.gamesradar.com/games/borderlands/borderlands-4-shift-codes-golden-keys/"
+  ]
+ ]
 }
