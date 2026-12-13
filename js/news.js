@@ -3303,6 +3303,23 @@ var NEWS = {
   // Werkstatt-Mods (mods.html), keine GitHub-Releases, Versionen stehen im Text.
   mods: [
     {
+      date: '2026-12-13',
+      de: 'Limit-Pause 0.5.0 bremst rechtzeitig: Ab 90 % des 5-Stunden-Limits startet nichts Neues mehr, keine Agenten und keine Workflows, und die laufende Runde endet. Der Stand steht in einer Datei, /weiter setzt nach dem Reset dort fort, auf Wunsch von selbst. Automatisches Komprimieren ist gesperrt, auch im Leerlauf.',
+      en: 'Limit pause 0.5.0 brakes in time: from 90% of the 5-hour limit nothing new starts, no agents and no workflows, and the running turn ends. The state is saved to a file, /weiter picks up there after the reset, by itself if you want. Automatic compaction is blocked, idle compaction included.',
+      es: 'La pausa de límite 0.5.0 frena a tiempo: a partir del 90 % del límite de 5 horas no arranca nada nuevo, ni agentes ni workflows, y el turno en curso termina. El estado queda en un archivo, /weiter continúa desde ahí tras el reinicio, por sí solo si quieres. La compactación automática está bloqueada, también en reposo.',
+      fr: 'La pause de limite 0.5.0 freine à temps : à partir de 90 % de la limite de 5 heures, plus rien de nouveau ne démarre, ni agents ni workflows, et le tour en cours se termine. L’état est enregistré dans un fichier, /weiter reprend à cet endroit après la réinitialisation, tout seul si vous le voulez. La compaction automatique est bloquée, même au repos.',
+      it: 'La pausa limite 0.5.0 frena in tempo: dal 90 % del limite di 5 ore non parte più nulla di nuovo, né agenti né workflow, e il turno in corso finisce. Lo stato viene salvato in un file, /weiter riprende da lì dopo il reset, da solo se vuoi. La compattazione automatica è bloccata, anche a riposo.',
+      nl: 'Limietpauze 0.5.0 remt op tijd: vanaf 90 % van de 5-uurslimiet start er niets nieuws meer, geen agents en geen workflows, en de lopende beurt eindigt. De stand staat in een bestand, /weiter gaat daar na de reset verder, vanzelf als je dat wilt. Automatisch comprimeren is geblokkeerd, ook in rust.',
+      pl: 'Pauza limitu 0.5.0 hamuje na czas: od 90 % limitu 5-godzinnego nie startuje już nic nowego, ani agenci, ani workflow, a trwająca tura się kończy. Stan trafia do pliku, /weiter po resecie podejmuje pracę w tym miejscu, na życzenie samo. Automatyczna kompresja jest zablokowana, także w bezczynności.',
+      pt: 'A pausa de limite 0.5.0 trava a tempo: a partir de 90 % do limite de 5 horas já não arranca nada de novo, nem agentes nem workflows, e a vez em curso termina. O estado fica guardado num ficheiro, /weiter retoma aí depois da reposição, sozinho se quiseres. A compactação automática está bloqueada, também em repouso.',
+      tr: 'Limit duraklatması 0.5.0 zamanında fren yapar: 5 saatlik limitin %90’ından itibaren yeni hiçbir şey başlamaz, ne ajan ne workflow, ve süren tur biter. Durum bir dosyaya kaydedilir, /weiter sıfırlamadan sonra oradan devam eder, istersen kendiliğinden. Otomatik sıkıştırma engellidir, boştayken de.',
+      ru: 'Пауза по лимиту 0.5.0 тормозит вовремя: с 90 % пятичасового лимита ничего нового не запускается, ни агенты, ни workflow, а текущий ход завершается. Состояние сохраняется в файл, /weiter после сброса продолжает с этого места, при желании сам. Автоматическое сжатие заблокировано, в том числе в простое.',
+      hi: 'सीमा-विराम 0.5.0 समय पर ब्रेक लगाता है: 5 घंटे की सीमा के 90 % से कुछ भी नया शुरू नहीं होता, न एजेंट, न वर्कफ़्लो, और चल रहा दौर समाप्त होता है। स्थिति एक फ़ाइल में सहेजी जाती है, रीसेट के बाद /weiter वहीं से आगे बढ़ता है, चाहो तो अपने आप। स्वचालित संपीड़न बंद है, निष्क्रिय रहने पर भी।',
+      zh: '限额暂停 0.5.0 会及时刹车：5 小时限额用到 90% 后，不再启动任何新内容，既没有新代理，也没有新工作流，正在进行的一轮也会结束。状态保存到文件中，重置后用 /weiter 从那里继续，也可以让它自动继续。自动压缩已被禁用，空闲时也不例外。',
+      ja: '上限ポーズ 0.5.0 は早めにブレーキをかけます。5時間上限の90%に達すると、新しいものは何も始まらず、エージェントもワークフローも起動せず、進行中のターンは終了します。状態はファイルに保存され、リセット後は /weiter でそこから再開します。自動で再開させることもできます。自動圧縮は、アイドル中も含めて止めてあります。',
+      ko: '한도 일시정지 0.5.0은 제때 브레이크를 걸어요. 5시간 한도의 90%부터는 새로운 것이 아무것도 시작되지 않고, 에이전트도 워크플로도 시작되지 않으며, 진행 중인 턴은 끝나요. 상태는 파일에 저장되고, 초기화 뒤에는 /weiter가 거기서부터 이어가요. 원하면 스스로 이어가요. 자동 압축은 유휴 상태에서도 막아 두었어요.',
+    },
+    {
       date: '2026-11-30',
       de: 'Wächter 0.3.1: Die Agenten-Bremse gibt den Platz eines Subagenten frei, sobald er endet, auch wenn er an einem Nutzungslimit oder einer Abo-Meldung stirbt. Vorher zählten solche Agenten eines Workflows bis eine Stunde nach ihrem Start weiter und sperrten neue Starts.',
       en: 'Guard 0.3.1: the agent brake frees a subagent’s slot as soon as it ends, even when it dies at a usage limit or a subscription error. Before, such workflow agents kept counting until an hour after their start and blocked new starts.',
