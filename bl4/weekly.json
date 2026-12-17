@@ -1,23 +1,23 @@
 {
  "black_market": {
-  "nr": "011",
-  "place": "Hütte in Tonnage Peel",
-  "area": "Tonnage Peel",
-  "region": "Carcadia Burn",
-  "how": "Schnellreise zum Rustical Hurl Order Silo (Grindstone of the Worthy), dann nach Westen Richtung Tonnage Peel; der Automat steht in der ersten Hütte direkt hinter der Gebietsgrenze. Bisher nur von MentalMars bestätigt.",
+  "nr": "012",
+  "place": "Bunker der Vestal Garrison",
+  "area": "Windspear",
+  "region": "Terminus Range",
+  "how": "Schnellreise zum Nightcap Safehouse (Windspear), durchs Haupttor raus und nach Süden zur Vestal Garrison. Der Automat steht auf der unteren Ebene des Bunkers in einem Raum auf der Ostseite, etwa auf halber Strecke durch den Tunnel.",
   "note": "Das Angebot ist bei jedem anders: 2 Legendaries in je 4 Varianten, ein Kauf pro Besuch, danach 30 Minuten Wartezeit."
  },
  "encore": {
-  "boss": "Bio-Bulkhead",
-  "where": "Synthetic Nave im Dissected Plateau (Fadefields). Schnellreise zum Deep Seven Order Silo, aus dem Fenster springen, ins Fahrzeug und nach Osten zur Synthetic Nave fahren. In der Order-Anlage geradeaus zum Aufzug, eine Ebene hoch und dem Weg zur Arena folgen. Der Big-Encore-Automat steht direkt vor der Arena.",
+  "boss": "Genone",
+  "where": "The Yawning Yard in Lopside (Carcadia Burn). Schnellreise zum Makeshift Chalete Safehouse, dann nach Süden an der Küste entlang; dort liegt ein versteckter Eingang zu Genones Anlage. Der Big-Encore-Automat steht direkt vor der Arena.",
   "loot": [
-   "Budget Deity",
-   "Sho Kunai",
-   "Waterfall"
+   "Oscar Mike",
+   "Recursive",
+   "Murmur"
   ],
-  "note": "Wochen-Herausforderung am Big-Encore-Automaten von Moxxi (roter Boss-Marker auf der Karte, freigeschaltet nach der Story ab UVH-Rang 1): kostet Eridium, der Boss hat doppelte HP. Die Dedicated Legendaries fallen dann mit festen 30 %, Phosphene mit 1,5 % und Pearlescent mit 1,18 %, unabhängig vom UVH. Bio-Bulkhead droppt Budget Deity (Pistol), Sho Kunai (Grenade) und Waterfall (Grenade). Tipp: Der mechanische Bulle hat eine Armor-Leiste, also Corrosive mitnehmen. Quelle: MentalMars."
+  "note": "Wochen-Herausforderung am Big-Encore-Automaten von Moxxi (roter Boss-Marker auf der Karte, freigeschaltet nach der Story ab UVH-Rang 1): kostet Eridium, der Boss hat doppelte HP. Die Dedicated Legendaries fallen dann mit festen 30 %, Phosphene mit 1,5 % und Pearlescent mit 1,18 %, unabhängig vom UVH. Genone droppt Oscar Mike (Assault Rifle), Recursive (Grenade) und Murmur (Assault Rifle). Tipp: Genone hat erst eine Shield-Leiste (Shock), dann Armor (Corrosive) und heilt sich bei wenig Leben; seine Waffe hat bei jedem Kampf ein zufälliges Element. Quelle: MentalMars."
  },
- "reset_utc": "2026-12-17T17:00:00Z",
+ "reset_utc": "2026-12-24T17:00:00Z",
  "shift": [
   {
    "a": "2026-09-29",
@@ -210,7 +210,11 @@
  ],
  "sources": [
   [
-   "Gearbox/MentalMars: Weekly Rotation 10.12.2026",
+   "Gearbox/2K: Weekly Activities 17.–24.12.2026",
+   "https://borderlands.2k.com/borderlands-4/update-notes/"
+  ],
+  [
+   "MentalMars: Winter Break Update 17.12.2026",
    "https://mentalmars.com/borderlands-4/patch-notes/"
   ],
   [
@@ -222,12 +226,16 @@
    "https://mentalmars.com/borderlands-4/gameplay/moxxis-encore/"
   ],
   [
-   "MentalMars: Bio-Bulkhead",
-   "https://mentalmars.com/bosses-enemies/bio-bulkhead/"
+   "MentalMars: Genone",
+   "https://mentalmars.com/bosses-enemies/genone/"
   ],
   [
    "MentalMars: Black Market",
    "https://mentalmars.com/borderlands-4/loot/black-market/"
+  ],
+  [
+   "TheBaseDotaku: Black Market",
+   "https://thebasedotaku.com/guides/borderlands-4-maurices-black-market-vending-machine-location-for-this-week/"
   ],
   [
    "MentalMars: SHiFT-Codes",
@@ -238,19 +246,19 @@
    "https://www.gamesradar.com/games/borderlands/borderlands-4-shift-codes-golden-keys/"
   ]
  ],
- "updated": "2026-12-10T18:46:33Z",
+ "updated": "2026-12-17T18:52:31Z",
  "v": 1,
- "week_end": "2026-12-17",
- "week_start": "2026-12-10",
+ "week_end": "2026-12-24",
+ "week_start": "2026-12-17",
  "wildcard": {
-  "mission": "A Traitor Within",
+  "mission": "Gone Are My Leggies",
   "mods": [
-   "Dazed",
-   "Robin Colinson",
-   "Sulfur Hexafluoride"
+   "Shielded",
+   "Irritable",
+   "Regenerative"
   ],
-  "reward": "Vamoose",
-  "reward_info": "Ripper-Sniper, Legendary",
+  "reward": "Bod",
+  "reward_info": "Daedalus-Shotgun, Legendary",
   "note": "Die Belohnung ist garantiert, und du kannst die Mission die ganze Woche wiederholen, bis der Roll passt. Start: ECHO-Menü → Karte → Wildcard-Symbol unten links gedrückt halten."
  }
 }
