@@ -1,24 +1,47 @@
 {
+ "v": 1,
+ "week_start": "2026-12-24",
+ "week_end": "2026-12-31",
+ "reset_utc": "2026-12-31T17:00:00Z",
+ "updated": "2026-12-24T18:47:45Z",
+ "encore": {
+  "boss": "Foundry Freaks (Frank the Furnace, Hank the Welder, Sal the Engineer)",
+  "where": "Ripper Drill Site „The Pitted Stain“ in Idolator's Noose (Fadefields). Schnellreise zum Someday Rise Safehouse, dann nach Süden zur Drill Site fahren. Der Big-Encore-Automat steht direkt vor der Arena.",
+  "loot": [
+   "Chaumurky",
+   "Chuck",
+   "Bloody Lumberjack"
+  ],
+  "note": "Wochen-Herausforderung am Big-Encore-Automaten von Moxxi (roter Boss-Marker auf der Karte, freigeschaltet nach der Story ab UVH-Rang 1): kostet Eridium, die Bosse haben doppelte HP. Die Dedicated Legendaries fallen dann mit festen 30 %, Phosphene mit 1,5 % und Pearlescent mit 1,18 %, unabhängig vom UVH. Frank the Furnace droppt Chaumurky (Grenade), Hank the Welder Chuck (Assault Rifle), Sal the Engineer Bloody Lumberjack (Assault Rifle). Tipp: Alle drei haben Armor (Corrosive) und danach Flesh (Incendiary); zwei stürmen auf dich zu, der dritte schießt Artillerie – erst die schnellen ausschalten und Abstand halten. Quelle: MentalMars."
+ },
+ "wildcard": {
+  "mission": "Crystal Brawl",
+  "mods": [
+   "Contagious",
+   "Chain Master",
+   "Robin Colinson"
+  ],
+  "reward": "Potato Thrower IV",
+  "reward_info": "Tediore-Assault-Rifle, Legendary",
+  "note": "Die Belohnung ist garantiert, und du kannst die Mission die ganze Woche wiederholen, bis der Roll passt. Start: ECHO-Menü → Karte → Wildcard-Symbol unten links gedrückt halten."
+ },
  "black_market": {
-  "nr": "012",
-  "place": "Bunker der Vestal Garrison",
-  "area": "Windspear",
-  "region": "Terminus Range",
-  "how": "Schnellreise zum Nightcap Safehouse (Windspear), durchs Haupttor raus und nach Süden zur Vestal Garrison. Der Automat steht auf der unteren Ebene des Bunkers in einem Raum auf der Ostseite, etwa auf halber Strecke durch den Tunnel.",
+  "nr": "013",
+  "place": "Ascension Plaza",
+  "area": "Terminus District",
+  "region": "Dominion",
+  "how": "Schnellreise zur Frantic Scrawl Fast Travel Station (Terminus District) und vom Safehouse nach Westen zur Ascension Plaza. Der Automat steht auf der Rückseite der zweiten Treppe. Bisher nur von MentalMars bestätigt.",
   "note": "Das Angebot ist bei jedem anders: 2 Legendaries in je 4 Varianten, ein Kauf pro Besuch, danach 30 Minuten Wartezeit."
  },
- "encore": {
-  "boss": "Genone",
-  "where": "The Yawning Yard in Lopside (Carcadia Burn). Schnellreise zum Makeshift Chalete Safehouse, dann nach Süden an der Küste entlang; dort liegt ein versteckter Eingang zu Genones Anlage. Der Big-Encore-Automat steht direkt vor der Arena.",
-  "loot": [
-   "Oscar Mike",
-   "Recursive",
-   "Murmur"
-  ],
-  "note": "Wochen-Herausforderung am Big-Encore-Automaten von Moxxi (roter Boss-Marker auf der Karte, freigeschaltet nach der Story ab UVH-Rang 1): kostet Eridium, der Boss hat doppelte HP. Die Dedicated Legendaries fallen dann mit festen 30 %, Phosphene mit 1,5 % und Pearlescent mit 1,18 %, unabhängig vom UVH. Genone droppt Oscar Mike (Assault Rifle), Recursive (Grenade) und Murmur (Assault Rifle). Tipp: Genone hat erst eine Shield-Leiste (Shock), dann Armor (Corrosive) und heilt sich bei wenig Leben; seine Waffe hat bei jedem Kampf ein zufälliges Element. Quelle: MentalMars."
- },
- "reset_utc": "2026-12-24T17:00:00Z",
  "shift": [
+  {
+   "c": "SFFJJ-ZKH9J-JTJTB-BTJJT-FKTB6",
+   "r": "5 Golden Keys",
+   "k": "keys",
+   "a": "2026-12-24",
+   "x": "2026-12-29",
+   "n": "neu, schnell einlösen"
+  },
   {
    "a": "2026-09-29",
    "c": "CSKJJ-63XZ6-BSKHK-SBBJJ-RRB9F",
@@ -85,6 +108,34 @@
    "k": "old",
    "r": "1 Golden Key",
    "x": ""
+  },
+  {
+   "c": "BH63J-KHS5C-5R3TW-T3TBJ-RWRRK",
+   "r": "Waffen-Skin „Electric Etch“",
+   "k": "cosm",
+   "a": "2026-12-23",
+   "x": "2030-12-31"
+  },
+  {
+   "c": "TSRTB-BSSWC-CR3TW-T3TBB-ZJFXH",
+   "r": "Waffen-Skin „Wave Collapse“",
+   "k": "cosm",
+   "a": "2026-12-21",
+   "x": "2030-12-31"
+  },
+  {
+   "c": "JS63T-RRS5W-K6B35-T3TTJ-TJZWB",
+   "r": "Waffen-Skin „Local Flavor“",
+   "k": "cosm",
+   "a": "2026-12-19",
+   "x": "2030-12-31"
+  },
+  {
+   "c": "3SFJT-SRZ5W-C6J3C-JTTBT-XCR3F",
+   "r": "Waffen-Skin „Bad Augury“",
+   "k": "cosm",
+   "a": "2026-12-17",
+   "x": "2030-12-31"
   },
   {
    "a": "2026-11-16",
@@ -210,11 +261,11 @@
  ],
  "sources": [
   [
-   "Gearbox/2K: Weekly Activities 17.–24.12.2026",
+   "Gearbox/2K: Weekly Activities 24.–31.12.2026",
    "https://borderlands.2k.com/borderlands-4/update-notes/"
   ],
   [
-   "MentalMars: Winter Break Update 17.12.2026",
+   "MentalMars: Patch Notes (Weekly Activities 24.12.2026)",
    "https://mentalmars.com/borderlands-4/patch-notes/"
   ],
   [
@@ -226,16 +277,12 @@
    "https://mentalmars.com/borderlands-4/gameplay/moxxis-encore/"
   ],
   [
-   "MentalMars: Genone",
-   "https://mentalmars.com/bosses-enemies/genone/"
+   "MentalMars: Foundry Freaks",
+   "https://mentalmars.com/bosses-enemies/foundry-freaks/"
   ],
   [
    "MentalMars: Black Market",
    "https://mentalmars.com/borderlands-4/loot/black-market/"
-  ],
-  [
-   "TheBaseDotaku: Black Market",
-   "https://thebasedotaku.com/guides/borderlands-4-maurices-black-market-vending-machine-location-for-this-week/"
   ],
   [
    "MentalMars: SHiFT-Codes",
@@ -245,20 +292,5 @@
    "GamesRadar: SHiFT-Codes",
    "https://www.gamesradar.com/games/borderlands/borderlands-4-shift-codes-golden-keys/"
   ]
- ],
- "updated": "2026-12-17T18:52:31Z",
- "v": 1,
- "week_end": "2026-12-24",
- "week_start": "2026-12-17",
- "wildcard": {
-  "mission": "Gone Are My Leggies",
-  "mods": [
-   "Shielded",
-   "Irritable",
-   "Regenerative"
-  ],
-  "reward": "Bod",
-  "reward_info": "Daedalus-Shotgun, Legendary",
-  "note": "Die Belohnung ist garantiert, und du kannst die Mission die ganze Woche wiederholen, bis der Roll passt. Start: ECHO-Menü → Karte → Wildcard-Symbol unten links gedrückt halten."
- }
+ ]
 }
